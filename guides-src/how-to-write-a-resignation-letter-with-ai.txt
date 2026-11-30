@@ -1,0 +1,92 @@
+title: How to Write a Resignation Letter With AI (Leave on Good Terms)
+cat: career claude
+date: 2026-11-30
+desc: Write a short, professional resignation letter and plan the talk with your manager, using AI for the draft and your own judgment for the decisions.
+lead: Write a short, professional resignation letter and plan the conversation with your manager, using AI for the draft and your own judgment for the decisions.
+---
+A resignation letter is one of the shortest things you will ever write for work, and one of the easiest to overthink. Most of the stress is not the letter. It is the conversation around it. AI is good at the first part: a clean, calm draft in a minute. This guide shows you how to get one, how to keep it honest, and how to prepare for the part AI can't do for you. Always check your contract and your company's policy before you send anything. This guide is general education, not legal or career advice.
+
+> **Before you start.** Don't paste your contract, your manager's name, salary details or anything confidential into AI. Use stand-ins like "my manager" and "my company". Not sure what's safe? See [What Not to Paste Into ChatGPT or Claude at Work](https://www.senna-filter.com/guides/what-not-to-paste-into-chatgpt-or-claude-at-work).
+
+## New to the words?
+
+- **Notice period.** How long you agree to keep working after you say you're leaving. It is often set in your contract or company policy, so check yours.
+- **Last day.** The final day you will work, in writing, so there is no confusion.
+- **Handover.** Passing your work, files and open tasks to the people who take over.
+- **Burning a bridge.** Leaving in a way that damages a relationship you may need later, like a reference.
+
+# 1. Settle the facts first
+
+~ AI can't decide these for you.
+
+**How to do it.** Before you open AI, write down your role, your intended last day, and who you are telling first. Check your contract or handbook for the notice period and how you are supposed to give notice (email, letter or in person). If you aren't sure, ask HR or look at the official policy rather than guessing.
+
+> **Start here.** Tell your manager in person or on a call before you send the letter, if you can. The letter confirms the conversation. It shouldn't be the surprise.
+
+# 2. Ask for a short, plain draft
+
+~ Short is professional. Long invites questions.
+
+```
+Write a short resignation letter for me. My role is [job title] at [company]. I am resigning and my last day will be [date]. Keep it to four or five sentences: say I'm resigning, give the last day, thank them, and offer to help with the handover. Do not give a reason for leaving. Keep the tone warm, calm and professional. No clichés.
+```
+
+**Check it.** The draft should name the date exactly as you typed it. AI sometimes changes dates or adds details you never gave it, so read every line.
+
+# 3. Make it sound like you
+
+~ A letter in your voice reads as sincere.
+
+```
+Here is the draft. Rewrite it so it sounds like a real person wrote it. I usually write like this: [paste two or three sentences of your own writing]. Keep the facts exactly the same and keep it under 120 words.
+```
+
+Take out any thank-you that isn't true. Gratitude works best when it is specific, so add one real thing, like a project or a person you learned from.
+
+# 4. Decide what to say about why
+
+~ You don't owe a long explanation.
+
+You can simply not give a reason. If you do share one, keep it neutral and about you, like a new opportunity or a change of direction. Never put complaints about people in a resignation letter. It may be kept in your file for years.
+
+```
+I'm leaving because [reason]. Give me three ways to say this in one neutral sentence that is true, doesn't blame anyone, and doesn't invite a debate.
+```
+
+# 5. Plan the conversation
+
+~ This is where AI is most useful.
+
+```
+I'm going to tell my manager I'm resigning. Act as my manager and ask the questions I'm likely to get, like why I'm leaving and whether I'd consider staying. Go one question at a time and wait for my answer. After each, tell me if my reply sounded clear and kind or if I should tighten it.
+```
+
+Decide ahead of time what you'll say if you are offered something to stay. A calm "Thank you, I've made my decision" is a full answer.
+
+# 6. Offer a handover plan
+
+~ This is what people remember about how you left.
+
+```
+Here are my main projects and tasks: [list them in plain words]. Help me write a one-page handover checklist: what's done, what's in progress, where the files are, and who to ask about what. Leave blanks for anything you don't know.
+```
+
+Share it with your manager, not the whole team, unless they ask you to.
+
+# 7. Read it, then send it yourself
+
+~ You are the last check.
+
+Read the letter out loud. Confirm the date, your name, and the right person in the "to" line. Send it from your work email if that is what your company expects, and keep a copy for yourself. Finally, check your next steps in the official policy: final pay, benefits and returning equipment.
+
+If you're also weighing pay at your current job first, see [How to Ask for a Raise With AI](https://www.senna-filter.com/guides/how-to-ask-for-a-raise-with-ai). For the wording of the email itself, [How to Write Emails With Claude](https://www.senna-filter.com/guides/how-to-write-emails-with-claude) helps you keep it human. And if your next job isn't lined up yet, start with [How to Write a Cover Letter With AI](https://www.senna-filter.com/guides/how-to-write-a-cover-letter-with-ai).
+
+## Resignation checklist
+
+[ ] I checked my contract or handbook for notice rules.
+[ ] I picked my last day and wrote it down.
+[ ] I told my manager before sending the letter, if I could.
+[ ] My letter is short and has no complaints.
+[ ] I read every line and the date is right.
+[ ] I made a handover list.
+[ ] I kept a copy and checked my final pay and benefits steps.

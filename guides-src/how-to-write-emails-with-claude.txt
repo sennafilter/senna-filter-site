@@ -86,6 +86,8 @@ Check names, dates, numbers and attachments. Read it out loud once. If it makes 
 
 > **The mistake.** Sending the first draft. A quick read catches wrong names and details Claude made up.
 
+Leaving a job? The same approach works for the hardest short email there is. See [How to Write a Resignation Letter With AI](https://www.senna-filter.com/guides/how-to-write-a-resignation-letter-with-ai).
+
 ## Email checklist
 
 [ ] I used my voice sample.
