@@ -1,0 +1,95 @@
+title: How to Prepare for a Difficult Conversation With AI
+cat: career life claude
+date: 2026-12-01
+desc: Get clear on what you want, rehearse with AI playing the other person, and walk into the talk calm, without sending a script you'd never say out loud.
+lead: Get clear on what you want, rehearse with AI playing the other person, and walk into the talk calm.
+---
+Most of us rehearse hard conversations in the shower, and the version in our head is either a fight or a collapse. Claude or ChatGPT can give you something better: a calm place to sort out what you actually want, hear how it might land and practice the first sentence out loud. It can't predict how a real person will react, and it shouldn't have the conversation for you. You still show up. You just show up prepared.
+
+> **A note on advice.** This is general education, not legal, HR, medical or mental health advice. If a situation involves safety, harassment, discrimination or legal rights, talk to HR, a lawyer or a qualified professional.
+
+## New to the words?
+
+- **Role-play.** You ask the AI to act as the other person so you can practice replying.
+- **Outcome.** The one result you'd be happy with after the conversation.
+- **Boundary.** A line you won't cross, like "I won't take on more work without a change in priorities."
+- **Opening line.** The first thing you say. It sets the tone for everything after.
+
+# 1. Dump it all out first
+
+~ Get the mess out of your head and onto the page.
+
+**How to do it.** Write what happened, how you feel and what you're afraid will happen. Don't edit. Then ask Claude to help you sort it.
+
+```
+I need to have a hard conversation with [a coworker / my manager / a family member / a friend]. Here's the situation, messy and unedited: [write it all out]. Don't give advice yet. Separate what actually happened (facts) from what I'm assuming or feeling. Then ask me up to five questions to help me get clear.
+```
+
+> **Start here.** Use stand-ins like "my manager" instead of real names, and leave out anything private. The guide on [what not to paste into ChatGPT or Claude at work](https://www.senna-filter.com/guides/what-not-to-paste-into-chatgpt-or-claude-at-work) covers what to keep out.
+
+# 2. Name the one outcome you want
+
+~ A vague goal makes a vague conversation.
+
+**How to do it.** Decide what "good" looks like. Is it an apology, a change in behavior, a decision, or just being heard? Pick one.
+
+```
+Based on what I've told you, help me define the one outcome I want from this conversation. Then help me write down: what I'd accept as a partial win, what I'm not willing to agree to, and what I'll do if the conversation goes nowhere.
+```
+
+# 3. Write a calm opening line
+
+~ The first thirty seconds matter most.
+
+```
+Write three possible opening lines for this conversation. Each should be short, say what I want to talk about without blaming, and sound like a real person talking, not a script. Make one warmer, one more direct and one that starts with a question.
+```
+
+Pick the one you could say without cringing, then reword it until it sounds like you. If it feels fake in your mouth, it will feel fake to them.
+
+# 4. Ask how it could go wrong
+
+~ Plan for the answer you're dreading.
+
+```
+Based on what I've told you, what are three realistic ways the other person might react? For example: defensive, dismissive or upset. For each, suggest one thing I could say that keeps the conversation calm and on track. Remind me these are guesses, not predictions.
+```
+
+**Why it matters.** AI is guessing from what you wrote. Treat its list as a prompt for your own thinking, because you know this person and it doesn't.
+
+# 5. Rehearse out loud
+
+~ Saying it is different from thinking it.
+
+```
+Role-play as [describe the person in a few honest sentences: how they talk, what they care about, how they usually react]. I'll say my opening line and we'll have the conversation. Stay in character and respond the way this person realistically might, not the way I wish they would. After five exchanges, step out of character and tell me: where I was clear, where I got defensive or vague, and one phrase to change.
+```
+
+If your app has voice mode, try it. Hearing your own voice shows you how it sounds. Then run it again and ask the AI to play the same person on a worse day.
+
+# 6. Plan the follow-up
+
+~ The conversation isn't over when it ends.
+
+```
+Help me plan what happens after this conversation. If it goes well, what should I do next? If it goes badly, how do I follow up calmly? Write a short message I could send afterward to confirm what we agreed, in plain words.
+```
+
+For the written follow-up, the [guide on writing emails with Claude](https://www.senna-filter.com/guides/how-to-write-emails-with-claude) helps you keep it short and in your own voice. And if the talk is about pay, see [how to ask for a raise with AI](https://www.senna-filter.com/guides/how-to-ask-for-a-raise-with-ai).
+
+## What AI can't do here
+
+- It can't know how the real person feels or will respond.
+- It doesn't know your history together unless you tell it, and what you tell it is only your side.
+- It will tend to agree with you. Ask it directly: "What might I be missing? How might the other person see this?"
+- It shouldn't write something you'd send in place of talking when the relationship matters. Use it to prepare, then speak for yourself.
+
+## Difficult conversation checklist
+
+[ ] I separated facts from assumptions.
+[ ] I picked one outcome and know what I won't agree to.
+[ ] I have an opening line that sounds like me.
+[ ] I practiced at least one bad-case reaction.
+[ ] I rehearsed out loud.
+[ ] I kept names and private details out of the chat.
+[ ] I know my follow-up.

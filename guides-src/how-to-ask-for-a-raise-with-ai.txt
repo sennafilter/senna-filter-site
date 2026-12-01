@@ -54,7 +54,7 @@ Using my accomplishments and this pay data, write a one-page summary I can bring
 Pretend to be my manager. I'm going to ask for a raise to [amount]. Respond realistically: sometimes supportive, sometimes pushing back about budget or timing. After each of my responses, give me one tip, then continue. Do three rounds.
 ```
 
-**Practice the hard answers.** Ask Claude to play a manager who says "not right now" or "the budget is frozen", and prepare what you'd say next, like asking what it would take to get there in six months.
+**Practice the hard answers.** Ask Claude to play a manager who says "not right now" or "the budget is frozen", and prepare what you'd say next, like asking what it would take to get there in six months. For a general method, see [how to prepare for a difficult conversation with AI](https://www.senna-filter.com/guides/how-to-prepare-for-a-difficult-conversation-with-ai).
 
 # 5. Plan the ask
 
