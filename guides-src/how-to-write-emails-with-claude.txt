@@ -40,6 +40,8 @@ Write an email to [who] about [topic]. My goal is for them to [reply with X / ap
 
 ~ Where AI helps the most.
 
+If the message is really a conversation you should have in person, [prepare for it with AI first](https://www.senna-filter.com/guides/how-to-prepare-for-a-difficult-conversation-with-ai).
+
 **Saying no.**
 
 ```
