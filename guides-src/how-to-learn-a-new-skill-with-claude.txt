@@ -78,6 +78,8 @@ Help me plan a final project that shows what I've learned. It should take about 
 Based on my progress this month, what should I focus on in the next 30 days to keep improving? What's the one habit that would help most?
 ```
 
+Learning a language? There's a [step-by-step guide to learning a language with AI](https://www.senna-filter.com/guides/how-to-learn-a-language-with-ai).
+
 ## Learning checklist
 
 [ ] I have a specific outcome I can show.
