@@ -86,6 +86,8 @@ Check names, dates, numbers and attachments. Read it out loud once. If it makes 
 
 > **The mistake.** Sending the first draft. A quick read catches wrong names and details Claude made up.
 
+Writing a regular progress email? See [How to Write a Weekly Status Update With AI](https://www.senna-filter.com/guides/how-to-write-a-weekly-status-update-with-ai).
+
 ## Email checklist
 
 [ ] I used my voice sample.
