@@ -1,0 +1,99 @@
+title: How to Write a Weekly Status Update With AI (In 10 Minutes)
+cat: career claude
+date: 2026-12-02
+desc: Turn your rough notes into a clear weekly status update with progress, blockers and next steps, plus how to check it before your boss reads it.
+lead: Turn a messy week into a short update your manager actually reads, without spending Friday afternoon staring at a blank page.
+---
+Most status updates are late for one reason: you have to remember the whole week, decide what matters, and make it sound organized, all at once. AI is good at the last two parts. You bring the facts, Claude shapes them into something short and clear, and you check it before it goes out. This guide shows the prompts, a simple structure and the mistakes to catch.
+
+> **General education, not workplace advice.** Every team has its own format and rules for what can be shared. Follow your company's AI policy, and read [What Not to Paste Into ChatGPT or Claude at Work](https://www.senna-filter.com/guides/what-not-to-paste-into-chatgpt-or-claude-at-work) before you paste anything.
+
+## New to the words?
+
+- **Status update.** A short message that tells people where your work stands: what moved, what's stuck, what's next.
+- **Blocker.** Something that stops you making progress until someone else acts.
+- **Ask.** A specific thing you need from the reader, such as a decision or a bit of their time.
+
+# 1. Dump your week, badly
+
+~ Raw facts first. Polish comes later.
+
+**What it is.** Open a note and type everything you can remember: things you finished, things you started, things that went wrong, and anything people asked you for. Calendar entries, sent emails and your to-do list can jog your memory. Don't organize it.
+
+> **Start here.** Keep a running note called "this week" and add one line whenever something happens. By Friday, step 1 is already done.
+
+# 2. Tell Claude who is reading
+
+~ The same week reads differently to different people.
+
+A status update for your direct manager can be detailed. One for senior leaders needs to be a few lines. Decide who it's for before you ask for a draft.
+
+```
+I need to write a weekly status update for [my manager / my team / leadership]. They care most about [deadlines / budget / customer impact / what they need to decide]. Here are my raw notes from the week:
+
+[paste notes]
+
+Turn this into an update with these parts: 1) progress this week, 2) what's next, 3) blockers or risks, 4) anything I need from the reader. Keep it under 150 words. Use plain language. Do not add anything that isn't in my notes.
+```
+
+**Why it matters.** The last sentence is the important one. Without it, AI will happily invent a tidy-sounding result you never achieved.
+
+# 3. Make it specific
+
+~ "Made progress on the project" tells the reader nothing.
+
+Vague updates get skimmed. If Claude gives you filler, push back.
+
+```
+Rewrite this so every line says what actually changed. Replace vague phrases like "made progress" or "worked on" with what was finished, and where something isn't finished, say what's left. If a line is vague because my notes were vague, mark it with [NEED DETAIL] instead of guessing.
+```
+
+**Make it better.** Add a number or a date wherever you have one, such as "approved by Tuesday" or "12 of 20 items done". Only use numbers you know are true.
+
+# 4. Be honest about blockers
+
+~ This is the part people soften until it's useless.
+
+A blocker buried in a cheerful paragraph doesn't get fixed. Ask Claude to make it clear and polite.
+
+```
+Here's a problem I need to flag: [describe it]. Write two or three sentences for my status update that say what's blocked, what the impact is if it stays blocked, and the specific thing I need from [name or role], and by when. Calm and factual, not dramatic and not apologetic.
+```
+
+> **The mistake.** Letting AI make a real problem sound smaller than it is. If the update would surprise your manager in a meeting, it's too soft.
+
+# 5. Check it before you send
+
+~ You are the one whose name is on it.
+
+Read it once as if you were the person receiving it, then run through these:
+
+- Is every item something that really happened this week?
+- Are names, dates and numbers right?
+- Does anything claim more than you've actually done?
+- Is there anything confidential that this audience shouldn't see?
+- Would the reader know what you're asking them to do?
+
+If you want a second pass, paste the draft back and ask: "What would a skeptical manager ask after reading this? List three questions." Then answer them in the update.
+
+# 6. Make it a weekly habit
+
+~ Same format every week means less work every week.
+
+Save your best update as a template. Next Friday, paste last week's update and this week's notes together, and let Claude write what changed.
+
+```
+Here is last week's status update and this week's raw notes. Write this week's update in the same format and length. Carry over any blocker that is still open and say whether it changed. Don't repeat items that were finished last week.
+```
+
+If you do this often, put your instructions in a Claude Project so you only paste the notes. [What Is a Claude Project and How to Set One Up](https://www.senna-filter.com/guides/what-is-a-claude-project-and-how-to-set-one-up) walks through it. For the follow-up after meetings, see [How to Turn Meeting Notes Into Action Items With AI](https://www.senna-filter.com/guides/how-to-turn-meeting-notes-into-action-items-with-ai), and for the message itself, [How to Write Emails With Claude](https://www.senna-filter.com/guides/how-to-write-emails-with-claude).
+
+## Status update checklist
+
+[ ] I'm allowed to use AI with this information.
+[ ] I wrote down my real notes before asking for a draft.
+[ ] I told Claude who the reader is and not to add anything new.
+[ ] Every line says what actually changed.
+[ ] Blockers and asks are clear and specific.
+[ ] I checked names, dates and numbers myself.
+[ ] I saved the format to reuse next week.
