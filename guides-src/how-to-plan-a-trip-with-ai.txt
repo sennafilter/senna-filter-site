@@ -74,6 +74,8 @@ Turn this itinerary into a clean page I can open on my phone, with a tab for eac
 
 Ask Claude for a short list of "if this goes wrong" notes: what to do if a flight is cancelled, where to find a pharmacy, and the local emergency number. Save it with your confirmations.
 
+Comparing gear, luggage or tech before you go? See [How to Research a Big Purchase With AI](https://www.senna-filter.com/guides/how-to-research-a-big-purchase-with-ai).
+
 ## Trip checklist
 
 [ ] I gave Claude my preferences, budget and pace.
