@@ -67,6 +67,8 @@ Every time I paste meeting notes, return: decisions, action items (owner and due
 
 ~ Use the last one to make the next one better.
 
+For the full version, see [How to Write a Meeting Agenda With AI](https://www.senna-filter.com/guides/how-to-write-a-meeting-agenda-with-ai).
+
 ```
 Here are the action items from our last meeting. Write a short agenda for the next one that starts with a status check on each item, then covers [new topics].
 ```
