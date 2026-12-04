@@ -1,0 +1,85 @@
+title: How to Write a Meeting Agenda With AI (In 5 Minutes)
+cat: career claude
+date: 2026-12-04
+desc: Turn a messy list of topics into a clear meeting agenda with times, owners and the decision you need, using prompts you can copy and reuse.
+lead: Turn a messy list of topics into a clear meeting agenda with times, owners and the decision you need.
+---
+Most bad meetings are bad before they start. Nobody knows why they're there, the topics run long, and the one decision that mattered never gets made. A good agenda fixes most of that, and it takes five minutes when AI does the formatting and you do the thinking. This guide shows how to go from a pile of topics to an agenda people actually read.
+
+> **Privacy first.** Don't paste confidential material into any AI tool unless your company allows it. Use stand-ins like "Client A" for names. See [What Not to Paste Into ChatGPT or Claude at Work](https://www.senna-filter.com/guides/what-not-to-paste-into-chatgpt-or-claude-at-work).
+
+## New to the words?
+
+- **Agenda.** The plan for a meeting: what you'll cover, in what order, for how long.
+- **Desired outcome.** What must be true when the meeting ends, such as "we picked a launch date."
+- **Parking lot.** A list of topics that came up but don't belong in this meeting.
+
+# 1. Decide why you're meeting
+
+~ If you can't say it in one sentence, don't schedule it yet.
+
+**What it is.** Before you open AI, write down the purpose and the outcome. AI can't know what your team needs to leave the room with.
+
+```
+I'm planning a meeting. Help me sharpen the purpose. Here's what I know: [who is coming, what's going on, what feels stuck]. Ask me up to five questions, one at a time, to work out the one outcome this meeting must produce. Then say it back in one sentence.
+```
+
+> **Start here.** Finish this sentence: "By the end, we will have decided or agreed ____." If it could be an email instead, send the email.
+
+# 2. Dump every topic
+
+~ Messy is fine. Sorting is the AI's job.
+
+```
+Here are all the topics people might want to raise, in no order: [paste list]. The meeting is [length] with [number] people. Sort them into: must discuss, quick update only, and better handled outside the meeting. Explain each choice in one line.
+```
+
+**Why it matters.** Cutting topics is the hardest part of an agenda, and the "better handled outside" bucket gives you permission to do it.
+
+# 3. Draft the agenda
+
+~ Times, owners and a goal for each item.
+
+```
+Write an agenda for a [length] meeting. Outcome: [your sentence]. Topics: [your must-discuss list]. For each item include a time, who leads it, and whether it's an update, a discussion or a decision. Leave 5 minutes at the end for next steps. Keep it to one page.
+```
+
+**Make it better.** Add "start with the decision item, not the updates" so the important thing doesn't get squeezed out.
+
+# 4. Add the pre-read
+
+~ Meetings go faster when people arrive prepared.
+
+```
+Write a short note to send with the agenda. Say why we're meeting, what I need from people, and anything they should read first. Under 100 words, friendly and direct.
+```
+
+# 5. Check it before you send
+
+~ AI formats well and knows nothing about your team.
+
+- Do the times add up to the meeting length?
+- Is each owner actually the right person, and do they know?
+- Is there a decision item with a clear question?
+- Did AI add topics or details you didn't give it?
+
+> **The mistake.** Packing in too much. If the agenda looks full, cut an item rather than rushing all of them.
+
+# 6. Reuse it for recurring meetings
+
+~ Build it once, adjust each week.
+
+```
+Here's last week's agenda and my notes on what happened. Write this week's agenda: carry over anything unfinished, add [new topics], and drop anything resolved. Same format.
+```
+
+Afterwards, [turn your notes into action items](https://www.senna-filter.com/guides/how-to-turn-meeting-notes-into-action-items-with-ai) so the next agenda starts from real follow-ups. If your prompts come back vague, [writing a better prompt](https://www.senna-filter.com/guides/how-to-write-a-good-prompt-for-claude) helps, and [writing emails with Claude](https://www.senna-filter.com/guides/how-to-write-emails-with-claude) covers the invite.
+
+## Meeting checklist
+
+[ ] I'm allowed to use AI with this material.
+[ ] I wrote the desired outcome in one sentence.
+[ ] Topics are sorted and extras cut.
+[ ] Each item has a time, an owner and a type.
+[ ] I read the agenda and checked it against my team's reality.
+[ ] I sent it with a short pre-read.
