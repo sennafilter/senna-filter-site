@@ -1,7 +1,7 @@
 title: 5 Claude Plugins Worth Installing
 cat: claude
 date: 2026-07-01
-desc: The exact plugins that turn Claude from a chat window into a specific kind of worker for your business.
+desc: The five Claude plugins worth installing, and what each one does, so Claude goes from a chat window to a specific kind of worker for your business.
 lead: The exact plugins that turn Claude from a chat window into a specific kind of worker for your business.
 ---
 ## What's a Cowork plugin?

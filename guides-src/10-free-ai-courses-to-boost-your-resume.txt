@@ -1,7 +1,7 @@
 title: 10 Free AI Courses to Boost Your Resume
 cat: resources
 date: 2026-08-07
-desc: Ten free AI courses from Microsoft, Google, IBM, Anthropic, and more, with the direct link to each.
+desc: Ten free AI courses from Microsoft, Google, IBM, Anthropic and more that you can add to your resume, with the direct link to each one.
 lead: Ten free AI courses worth adding to your resume, with the direct link to each.
 ---
 # 1. Career Essentials in Generative AI

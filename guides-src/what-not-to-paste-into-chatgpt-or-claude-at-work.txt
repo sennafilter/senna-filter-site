@@ -92,3 +92,5 @@ Keep it in your notes app or in your Claude instructions, so it's in front of yo
 [ ] I replaced names, numbers and identifiers with placeholders.
 [ ] I didn't paste passwords, customer records or anything under an NDA.
 [ ] I read the result before sending or sharing it.
+
+Writing a complaint about a company? The same habit applies. See [how to write a complaint letter with AI](https://www.senna-filter.com/guides/how-to-write-a-complaint-letter-with-ai).
