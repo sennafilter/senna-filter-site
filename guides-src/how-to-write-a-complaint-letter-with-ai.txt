@@ -1,0 +1,92 @@
+title: How to Write a Complaint Letter With AI (That Gets a Reply)
+cat: claude prompting
+date: 2026-12-05
+desc: Write a clear, calm complaint letter or email with AI that states the facts, names the fix you want and gets taken seriously, without made-up details.
+lead: Turn a frustrating experience into a short, factual letter that tells the company exactly what went wrong and what you want done.
+---
+Most complaints get ignored for one of two reasons: they're an angry wall of text, or they never say what the writer actually wants. AI is good at the middle part: organizing your facts, calming the tone and tightening the wording. It can't know what happened, so the facts have to come from you. This guide shows you how to get a letter that's easy for a real person to act on.
+
+> **A note on advice.** This is general education, not legal or financial advice. Consumer rights and deadlines vary by place, so check official sources or ask a professional for anything high-stakes.
+
+## New to the words?
+
+- **Complaint letter.** A short written message that explains a problem and asks for a specific fix. Email counts.
+- **Resolution.** The outcome you want: a refund, a replacement, a repair, a correction or an apology.
+- **Paper trail.** Dates, order numbers, receipts, screenshots and past messages that back up what you say.
+
+# 1. Gather your facts first
+
+~ AI can't remember what you don't tell it.
+
+**How to do it.** Before you open Claude, collect what happened and when, the amounts involved, order or account numbers, and anyone you already talked to. Write it in any order.
+
+```
+Here are the facts about my problem, in no particular order: [paste your notes]. Put them in a clear timeline. List anything that's missing or unclear and ask me questions about it. Don't add any detail I didn't give you.
+```
+
+> **Start here.** If a fact isn't in your notes, don't let AI fill it in. Dates and amounts are the first things it will guess at.
+
+# 2. Decide what you want
+
+~ A complaint with no request is just venting.
+
+**How to do it.** Pick one realistic outcome, and a backup. Ask for something the company can actually do.
+
+```
+Based on this timeline, suggest three reasonable outcomes I could ask for, from simplest to biggest. For each, say what the company would need to do. I'll pick one.
+```
+
+**Why it matters.** "I want a full refund of $X" is easy to approve. "Make this right" is easy to ignore.
+
+# 3. Draft the letter
+
+~ Short, specific and calm.
+
+```
+Write a complaint email to [company or department]. Use only the timeline and request I gave you. Keep it under 250 words. Tone: polite, firm and factual. Structure: one sentence on what happened, the key dates and amounts, what I've already tried, and the specific outcome I want, with a reasonable date to respond by. No threats and no exaggeration.
+```
+
+**Tip.** Ask for a subject line that names the problem and your order or account number, so the right person can find it fast.
+
+# 4. Check it against your records
+
+~ Never send a letter you haven't verified.
+
+**How to do it.** Read the draft line by line next to your receipts and messages. Check every date, amount, name and number. Our guide on [catching AI when it's wrong](https://www.senna-filter.com/guides/how-to-catch-ai-when-its-lying) has quick checks you can use.
+
+```
+Here's my draft and my original notes. Compare them and list anything in the draft that isn't in my notes, or that's worded more strongly than my notes support.
+```
+
+# 5. Tune the tone
+
+~ Firm is not the same as angry.
+
+If it sounds too harsh or too soft, say so. Tone is easy to adjust, and the facts stay the same.
+
+```
+Give me two versions of this letter: one friendlier and one more formal. Keep every fact and the request the same.
+```
+
+For help keeping your own voice, see [how to write emails with Claude](https://www.senna-filter.com/guides/how-to-write-emails-with-claude).
+
+# 6. Protect your privacy, then send and follow up
+
+~ Share only what the company needs.
+
+Leave out anything the company doesn't need, like full card numbers or passwords, and be careful about what you paste into any AI tool. Our guide on [what not to paste into ChatGPT or Claude](https://www.senna-filter.com/guides/what-not-to-paste-into-chatgpt-or-claude-at-work) explains what to keep out.
+
+Send it through the company's official contact or complaints page, and keep a copy. Some organizations, such as ombudsman offices, prefer complaints in your own words, so check their guidance before using a draft. If you don't hear back by your date, ask Claude for a short, polite follow-up.
+
+```
+Write a two-sentence follow-up to my earlier complaint. Mention the date I sent it, restate the outcome I'm asking for and ask for a reply by [date].
+```
+
+## Complaint letter checklist
+
+[ ] I gathered my dates, amounts and numbers first.
+[ ] I picked one clear outcome to ask for.
+[ ] The letter is short and calm.
+[ ] I checked every fact against my records.
+[ ] I left out private details the company doesn't need.
+[ ] I kept a copy and noted when to follow up.

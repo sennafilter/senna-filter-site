@@ -86,6 +86,8 @@ Check names, dates, numbers and attachments. Read it out loud once. If it makes 
 
 > **The mistake.** Sending the first draft. A quick read catches wrong names and details Claude made up.
 
+For a tougher message, see [how to write a complaint letter with AI](https://www.senna-filter.com/guides/how-to-write-a-complaint-letter-with-ai).
+
 ## Email checklist
 
 [ ] I used my voice sample.

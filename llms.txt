@@ -12,6 +12,11 @@
 
 ## Guides
 
+- [How to Write a Complaint Letter With AI (That Gets a Reply)](https://www.senna-filter.com/guides/how-to-write-a-complaint-letter-with-ai): Write a clear, calm complaint letter or email with AI that states the facts, names the fix you want and gets taken seriously, without made-up details.
+- [Things to Build for Your Role](https://www.senna-filter.com/guides/things-to-build-for-your-role): Thirty tool ideas for sales, marketing, HR, finance, operations, support, teaching, legal, project management and small business, with a starter prompt for each role.
+- [Two Ways AI Gets Things Wrong (and Three Ways to Fix It)](https://www.senna-filter.com/guides/two-ways-ai-gets-things-wrong): Hallucinations and reasoning errors are two different mistakes with two different fixes. How to tell which one you're looking at, plus three copy-paste fixes.
+- [How to Write a Cover Letter With AI (That Sounds Like You)](https://www.senna-filter.com/guides/how-to-write-a-cover-letter-with-ai): Write a cover letter with Claude or ChatGPT from your real experience and the job posting, then edit it until it sounds like you, not a robot.
+- [Install Claude Code: The Setup Guide](https://www.senna-filter.com/guides/install-claude-code): How to install Claude Code on Mac or Windows, sign in, and start your first session. No coding background needed.
 - [What Not to Paste Into ChatGPT or Claude at Work](https://www.senna-filter.com/guides/what-not-to-paste-into-chatgpt-or-claude-at-work): Is it safe to put work info into ChatGPT or Claude? A plain-English check for what to keep out, how to swap in safe stand-ins, and who to ask.
 - [How to Analyze a Spreadsheet With Claude (No Formulas Needed)](https://www.senna-filter.com/guides/how-to-analyze-a-spreadsheet-with-claude): Upload a spreadsheet, ask questions in plain English and get trends, totals and charts, plus how to check Claude's math before you trust it.
 - [How to Learn a New Skill With Claude in 30 Days](https://www.senna-filter.com/guides/how-to-learn-a-new-skill-with-claude): Build a 30-day learning plan with practice, feedback and a final project, for almost any skill.
@@ -53,14 +58,14 @@
 - [Build Your First AI Agent](https://www.senna-filter.com/guides/build-your-first-ai-agent): Start with one text file. Have a working agent by the end of the day.
 - [Sol, Terra, Luna: Which ChatGPT Model to Use When](https://www.senna-filter.com/guides/sol-terra-luna-which-chatgpt-model-to-use): ChatGPT's three new models, and the job each one is actually built for.
 - [Set Up Claude in One Day](https://www.senna-filter.com/guides/set-up-claude-in-one-day): The five things to set up first, so Claude stops feeling like ChatGPT in 2022.
-- [10 Free AI Courses to Boost Your Resume](https://www.senna-filter.com/guides/10-free-ai-courses-to-boost-your-resume): Ten free AI courses from Microsoft, Google, IBM, Anthropic, and more, with the direct link to each.
+- [10 Free AI Courses to Boost Your Resume](https://www.senna-filter.com/guides/10-free-ai-courses-to-boost-your-resume): Ten free AI courses from Microsoft, Google, IBM, Anthropic and more that you can add to your resume, with the direct link to each one.
 - [Build an App With No Code and Actually Own It](https://www.senna-filter.com/guides/build-an-app-with-no-code-and-own-it): Go from an idea to a live link you control, in three tools.
 - [The 3 Levels of ChatGPT and Claude](https://www.senna-filter.com/guides/the-3-levels-of-chatgpt-and-claude): What each product is actually for, and when to reach for it.
 - [Humanizer: Delete Every AI Tell in Your Writing](https://www.senna-filter.com/guides/humanizer-delete-every-ai-tell-in-your-writing): Set up the free skill in a few minutes, plus all 33 tells it hunts for, so you can catch them yourself.
 - [Why AI Lies to You](https://www.senna-filter.com/guides/why-ai-lies-to-you): The one reason AI hands you confident wrong answers, and three ways to catch it before it burns you.
 - [Record a Skill](https://www.senna-filter.com/guides/record-a-skill): Teach Claude a task by doing it once. It watches, and never makes you explain it again.
 - [How to Actually Ship an App](https://www.senna-filter.com/guides/how-to-actually-ship-an-app): The five-tool pipeline that takes an AI idea from "looks cool on my screen" to a live URL you can send anyone.
-- [22 Free Anthropic AI Courses, Ranked](https://www.senna-filter.com/guides/22-free-anthropic-ai-courses-ranked): Every one is free. Here's the order to actually take them in.
+- [22 Free Anthropic AI Courses, Ranked](https://www.senna-filter.com/guides/22-free-anthropic-ai-courses-ranked): Every Anthropic AI course is free. Here are 22 of them ranked, plus the best order to take them in so you learn the most without wasting time.
 - [How to Catch AI When It's Lying](https://www.senna-filter.com/guides/how-to-catch-ai-when-its-lying): The full list: why AI answers wrong with total confidence, and exactly what to do about it.
 - [Claude Design Just Got Way Better](https://www.senna-filter.com/guides/claude-design-just-got-way-better): Three upgrades that turn Claude Design into a real creative tool, and how to use each one.
 - [The Instagram Carousel Agent](https://www.senna-filter.com/guides/the-instagram-carousel-agent): Set up Claude once, then direct your carousels instead of designing them.
@@ -74,7 +79,7 @@
 - [Prompt Prefixes](https://www.senna-filter.com/guides/prompt-prefixes): Four words that completely change how Claude responds — before it even reads your question.
 - [Vibe Coding Starter Kit](https://www.senna-filter.com/guides/vibe-coding-starter-kit): Your idea, plain English, a working app — no code required. The tools and exact prompts to get there.
 - [Your Voice Setup Kit](https://www.senna-filter.com/guides/voice-setup-kit): Fill this out once and Claude writes in your actual voice from here on — not stiff robot-speak.
-- [5 Claude Plugins Worth Installing](https://www.senna-filter.com/guides/5-claude-plugins-worth-installing): The exact plugins that turn Claude from a chat window into a specific kind of worker for your business.
+- [5 Claude Plugins Worth Installing](https://www.senna-filter.com/guides/5-claude-plugins-worth-installing): The five Claude plugins worth installing, and what each one does, so Claude goes from a chat window to a specific kind of worker for your business.
 
 ## Contact
 

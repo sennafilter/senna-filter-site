@@ -1,7 +1,7 @@
 title: 22 Free Anthropic AI Courses, Ranked
 cat: resources
 date: 2026-07-17
-desc: Every one is free. Here's the order to actually take them in.
+desc: Every Anthropic AI course is free. Here are 22 of them ranked, plus the best order to take them in so you learn the most without wasting time.
 lead: Every one is free. Here's the order to actually take them in.
 ---
 Anthropic has twenty-two free courses and no map for where to start, so most people open one, feel behind, and close the tab. This is the path. Start at your level, follow the track, and skip the ones that aren't for you yet.
