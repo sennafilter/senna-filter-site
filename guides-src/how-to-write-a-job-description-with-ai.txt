@@ -1,0 +1,80 @@
+title: How to Write a Job Description With AI
+cat: claude prompting
+date: 2026-12-06
+desc: Write a clear, honest job description with AI in 20 minutes: gather the facts first, draft with a prompt, then cut the jargon and check it for fairness.
+lead: Write a clear, honest job description in about 20 minutes. Gather the facts first, let AI draft, then cut the jargon and check it before you post.
+---
+A job description is the first thing a candidate reads about your team, and most of them read badly: a wall of buzzwords, a list of twenty "must haves" and no idea what the person will actually do on a Tuesday. AI can write a decent draft fast. What it can't do is know your role. This guide shows how to give it the real facts, get a draft you'd be proud to post, and check it before it goes out.
+
+> **A note on fairness.** Hiring is regulated, and the rules differ by place. Treat AI output as a draft, have HR or a manager review it, and check your local rules on pay, wording and who can apply. This guide is general education, not legal or HR advice.
+
+## New to the words?
+
+- **Responsibilities.** What the person will do day to day.
+- **Requirements.** What they must already have to do the job from the start.
+- **Nice to have.** Things that help but can be learned on the job.
+- **Jargon.** Insider words and buzzwords that mean little to someone outside your company.
+
+# 1. Get the facts out of your head
+
+~ AI can't invent what you haven't told it.
+
+**How to do it.** Before you open Claude or ChatGPT, write rough answers to a few questions: What problem does this person solve? What will they do in the first month? Who do they work with? What is the pay range and the work setup (office, remote, hybrid)? Bullet points are fine.
+
+> **Start here.** If you can't answer "what does a good first six months look like?", stop and talk to the hiring manager. No prompt fixes an unclear role.
+
+# 2. Draft with a prompt that sets the rules
+
+~ Say who it's for, what to include and what to avoid.
+
+```
+Write a job description for a [job title] at [company type, e.g. a 30-person nonprofit]. Here are my notes: [paste your rough bullets]. Use these sections: a two-sentence summary, what you'll do, what you need, nice to have, and about the team. Write in a warm, direct tone. Avoid buzzwords like "rockstar", "ninja" and "synergy". Do not add any benefits, pay or requirements I didn't give you.
+```
+
+**Check it.** The last sentence matters. Without it, AI often adds perks and requirements that sound right but aren't true for your company.
+
+# 3. Match your company's voice
+
+~ A draft that sounds like everyone else's won't stand out.
+
+```
+Here are two paragraphs from our website: [paste them]. Rewrite the draft so it sounds like us: same level of formality, same kind of words. Don't copy sentences, just match the tone.
+```
+
+# 4. Cut the list down
+
+~ Long requirement lists scare off good people.
+
+```
+Look at the "what you need" section. Split it into true must-haves (the person can't do the job without them on day one) and things that can be learned. Tell me which items you'd move to "nice to have" and why. Flag any requirement that is really a stand-in for something else, like "10 years of experience".
+```
+
+**What to do next.** You decide what moves. Ask the hiring manager before you drop anything.
+
+# 5. Check it for clarity and fairness
+
+~ Read it the way a stranger would.
+
+```
+Review this job description as someone who has never heard of our company. List anything confusing or full of jargon. Then point out wording that might put off qualified people for reasons unrelated to the job, such as unnecessary degree requirements or phrases aimed at one type of person. Suggest plainer alternatives.
+```
+
+> **The mistake.** Trusting the review as the final word. It's a second pair of eyes, not a compliance check. Have a person read it too.
+
+# 6. Add the facts only you can verify
+
+~ This is where AI drafts go wrong.
+
+Fill in the pay range, location, schedule, benefits and how to apply yourself, from official company sources. Then read the whole thing out loud. If a sentence makes you wince, rewrite it in your own words.
+
+Writing the prompts well makes a big difference, so see [How to Write a Good Prompt for Claude](https://www.senna-filter.com/guides/how-to-write-a-good-prompt-for-claude). If your notes include real names or internal details, check [What Not to Paste Into ChatGPT or Claude at Work](https://www.senna-filter.com/guides/what-not-to-paste-into-chatgpt-or-claude-at-work) first. And because AI can state wrong things confidently, [How to Catch AI When It's Lying](https://www.senna-filter.com/guides/how-to-catch-ai-when-its-lying) is worth a read before you post.
+
+## Job description checklist
+
+[ ] I wrote down what the person will actually do before prompting.
+[ ] I told AI not to invent pay, benefits or requirements.
+[ ] The summary says what the job is in two sentences.
+[ ] Must-haves and nice-to-haves are separated.
+[ ] Buzzwords and jargon are gone.
+[ ] I added pay, location and how to apply myself.
+[ ] A manager or HR reviewed it before posting.
