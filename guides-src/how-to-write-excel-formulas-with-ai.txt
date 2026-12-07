@@ -1,0 +1,103 @@
+title: How to Write Excel Formulas With AI (Without Guessing)
+cat: life claude
+date: 2026-12-07
+desc: Describe what you want in plain English, get a working Excel or Google Sheets formula, and learn how to test it before you trust it.
+lead: Describe what you want in plain English, get a working Excel or Google Sheets formula, and learn how to test it before you trust it.
+---
+You know what you want the spreadsheet to do. You just don't know which function does it, or why the formula you found online throws an error. AI can bridge that gap. You describe the goal in everyday words, it writes the formula, and it explains what each piece does. This guide shows you how to ask, how to test the result and how to fix it when it breaks.
+
+> **A note on honesty.** This is general education, not professional financial or accounting advice. If a spreadsheet drives money, payroll or a report others rely on, have someone who knows the subject review it.
+
+## New to the words?
+
+- **Formula.** An instruction typed into a cell, starting with an equals sign, that calculates something.
+- **Function.** A built-in tool inside a formula, like SUM or IF. Think of it as a ready-made recipe.
+- **Cell reference.** The address of a cell, like B2 (column B, row 2).
+- **Range.** A block of cells, like B2:B50.
+
+# 1. Describe your sheet before your goal
+
+~ AI can't see your spreadsheet unless you tell it what's in it.
+
+**How to do it.** Tell Claude or ChatGPT which app you use (Excel or Google Sheets), then list your columns by letter with a few made-up sample rows. Fake data is fine and safer than real data.
+
+```
+I'm using [Excel or Google Sheets]. My sheet has these columns:
+A: Date
+B: Customer name
+C: Product
+D: Amount
+Here are three sample rows: [paste or type examples]. Data starts in row 2.
+```
+
+> **Start here.** Pick one calculation you do by hand today, like "total for one customer" or "flag anything overdue." Start with that one.
+
+# 2. State the goal in plain English
+
+~ Say what the answer should look like, not which function to use.
+
+```
+In cell F2, I want to show the total Amount for the customer whose name I type in E2. Give me the formula, then explain each part in one plain sentence. If there's more than one way, give me the simplest.
+```
+
+**Why it works.** Naming the exact cell where the answer goes, and where the inputs live, removes most of the guessing that causes wrong formulas.
+
+# 3. Paste it in and test it on a case you know
+
+~ A formula that runs is not the same as a formula that's right.
+
+Copy the formula into your cell. Then check it against something you can verify by hand: filter the sheet for one customer and add up their rows yourself. If the two numbers match, try a second case, ideally an odd one, such as a customer with no rows.
+
+> **The mistake.** Trusting the first number you see. A confident formula can still add the wrong column or skip the last row.
+
+# 4. When you get an error, paste it back
+
+~ Error messages are clues, and AI reads them well.
+
+```
+I used your formula and got this error: [paste the error text or describe what you see]. The formula in the cell is: [paste it]. What went wrong, and what's the fixed version?
+```
+
+Common culprits are a range that's off by a row, numbers stored as text, or a formula built for a different app. Ask Claude to check for these by name.
+
+# 5. Ask it to explain a formula you inherited
+
+~ Understanding beats copying.
+
+If a coworker left you a formula you don't trust, paste it in.
+
+```
+Explain this formula in plain English, step by step, as if I've never used spreadsheets: [paste formula]. Then tell me what could make it return a wrong answer.
+```
+
+# 6. Clean up messy data with a helper formula
+
+~ Extra spaces, mixed capitalization and text dates are formula killers.
+
+```
+Column B has names with extra spaces and mixed capitalization. Give me a formula for column C that cleans each name, and tell me how to turn the results into plain values once I'm happy with them.
+```
+
+For bigger questions about what your numbers mean, see [How to Analyze a Spreadsheet With Claude](https://www.senna-filter.com/guides/how-to-analyze-a-spreadsheet-with-claude).
+
+# 7. Save what works
+
+~ So you ask once, not every month.
+
+Keep a note with the prompt, the formula and a line about what it does. If you use Claude often, a Project can hold your sheet's layout so you don't re-explain it. Here's how: [What Is a Claude Project and How to Set One Up](https://www.senna-filter.com/guides/what-is-a-claude-project-and-how-to-set-one-up).
+
+Function names and menus can differ between Excel versions and Google Sheets, and they change over time. If something isn't available to you, check your app's official help pages.
+
+## Formula checklist
+
+[ ] I told the AI which app I'm using.
+[ ] I listed my columns by letter with sample rows.
+[ ] I said which cell the answer goes in.
+[ ] I asked for a plain-English explanation.
+[ ] I tested it against a result I worked out by hand.
+[ ] I tried one unusual case, like an empty row.
+[ ] I saved the working prompt and formula.
+
+## Where to go next
+
+Sharpen your asks with [How to Write a Good Prompt for Claude](https://www.senna-filter.com/guides/how-to-write-a-good-prompt-for-claude). Want to know when AI answers can't be trusted? Read [How to Catch AI When It's Lying](https://www.senna-filter.com/guides/how-to-catch-ai-when-its-lying). Tracking spending? Try [How to Make a Budget With Claude](https://www.senna-filter.com/guides/how-to-make-a-budget-with-claude).

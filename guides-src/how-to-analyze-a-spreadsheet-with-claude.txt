@@ -71,7 +71,7 @@ If Claude can build the chart for you, great. If not, ask for the table and make
 Show me the spreadsheet formula that would calculate [what you just asked for] in [Excel or Google Sheets], using my actual column letters. Explain it in one plain sentence.
 ```
 
-Paste it into a cell and see if it matches Claude's number. If it does, you have a repeatable answer you can trust.
+Paste it into a cell and see if it matches Claude's number. For a deeper walkthrough of formula prompts, see [How to Write Excel Formulas With AI](https://www.senna-filter.com/guides/how-to-write-excel-formulas-with-ai). If it does, you have a repeatable answer you can trust.
 
 # 6. Check the math
 

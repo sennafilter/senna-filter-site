@@ -79,3 +79,5 @@ Want to dig deeper into any spreadsheet, not just bank files? See [How to Analyz
 [ ] I reviewed every recurring charge.
 [ ] I picked one goal for the budget.
 [ ] I picked a day each month to check in.
+
+Want your budget to calculate itself? See [How to Write Excel Formulas With AI](https://www.senna-filter.com/guides/how-to-write-excel-formulas-with-ai).
