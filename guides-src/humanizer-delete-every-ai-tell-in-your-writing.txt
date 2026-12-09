@@ -162,3 +162,5 @@ Now humanize this text: [paste the AI text]
 Let AI do the first draft. Just don't let it sound like AI did.
 
 Install it once, run everything through it before it goes out — emails, proposals, website copy. Even the drafts you only got AI to start.
+
+Writing something personal, like a toast? See [How to Write a Wedding Toast With AI](https://www.senna-filter.com/guides/how-to-write-a-wedding-toast-with-ai).

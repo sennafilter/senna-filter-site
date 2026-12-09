@@ -98,3 +98,5 @@ AI sometimes states things confidently that are wrong, which is why step 6 matte
 [ ] I read it aloud and changed anything that doesn't sound like me.
 [ ] I checked the company name, job title and contact name by hand.
 [ ] I saved my notes and prompts for the next application.
+
+Writing something personal like a speech? See [How to Write a Wedding Toast With AI](https://www.senna-filter.com/guides/how-to-write-a-wedding-toast-with-ai) for the same approach.

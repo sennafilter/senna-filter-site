@@ -1,0 +1,88 @@
+title: How to Write a Wedding Toast With AI (That Sounds Like You)
+cat: life prompting
+date: 2026-12-09
+desc: Write a wedding toast with Claude or ChatGPT: share your real stories, get a draft in your voice, then trim it to a length you can say out loud.
+lead: Write a wedding toast with Claude or ChatGPT: share your real stories, get a draft in your voice, then trim it to a length you can say out loud.
+---
+A good toast is not a polished speech. It is two or three true stories about the couple, said warmly, in under three minutes. AI can't supply the stories, because it wasn't there. What it can do is turn your scattered memories into a clear shape, so you stop staring at a blank page. This guide shows how to do that without ending up with a toast that sounds like a greeting card.
+
+> **A quick note.** Wedding customs differ by family and culture. Ask the couple or a parent if there is anything you should include or avoid, and check the time you've been given.
+
+## New to the words?
+
+- **Prompt.** The instructions you type to the AI.
+- **Draft.** A first version you plan to change, not read straight off the screen.
+- **Voice.** How you naturally talk: your word choices, your jokes, your pace.
+
+# 1. Dump your memories first
+
+~ Raw and messy is fine.
+
+Before you open any AI tool, jot down what you actually know: how you met the person, one funny moment, one moment that showed their character, and what you've noticed since they met their partner. Bullet points are enough.
+
+> **Start here.** Aim for three real moments. Everything else in the toast is built around them, and they are the part no AI can write for you.
+
+# 2. Tell the AI who you are and what the room is like
+
+~ Context makes it sound less generic.
+
+```
+I'm giving a wedding toast. I'm the [best man / maid of honor / sibling / friend / parent]. The couple are [names]. The crowd is [mixed ages, family-friendly / mostly friends]. I want it to take about [2] minutes, with a [warm and a little funny] tone. Here are my notes: [paste your notes]. Ask me three questions before you write anything.
+```
+
+**Why the questions matter.** The follow-ups pull out details you forgot, and those details are what make a toast feel personal.
+
+# 3. Get a first draft in your voice
+
+~ Show it how you really talk.
+
+Paste a text message or a paragraph you wrote that sounds like you, then ask for a draft.
+
+```
+Here is a sample of how I write: [paste a few sentences]. Using my notes and the answers I gave you, write a first draft of the toast. Match my voice, use short sentences that are easy to say out loud, and don't add any story, fact or detail I didn't give you. If something is missing, put [BRACKETS] there instead of inventing it.
+```
+
+**Check this part.** AI likes to make up charming details. Read every line and delete anything that didn't really happen.
+
+# 4. Fix the structure
+
+~ Open, story, turn, raise the glass.
+
+A simple shape works almost every time: a one-line introduction of who you are, a short funny or sweet story, a moment that shows why the couple fits together, then the toast itself.
+
+```
+Check my draft against this shape: intro of who I am, one short story, a line about why these two work together, then a closing line where I ask everyone to raise a glass. Tell me where it drags, and suggest cuts. Don't rewrite the whole thing.
+```
+
+# 5. Test the jokes
+
+~ Is it funny to the room, or just to you?
+
+```
+Flag any line that could embarrass the couple, their families or a guest, or that depends on an inside joke most people won't get. Suggest a gentler version of each.
+```
+
+Keep humor aimed at yourself or at something the couple would happily laugh about. If you're unsure whether a story is okay to tell, leave it out or ask the couple.
+
+# 6. Practice out loud
+
+~ This is the step that matters most.
+
+Read it aloud, with a timer. Anything that makes you stumble should be shortened. Ask the AI to make a cue-card version with just the key words for each section so you aren't reading a page.
+
+```
+Turn my final toast into a cue card: one short line per section, with the first few words of each story so I can find my place.
+```
+
+> **The mistake.** Reading the AI draft word for word. If it doesn't sound like you when you say it, change the words until it does.
+
+For more on keeping AI writing from sounding robotic, see [Humanizer: Delete Every AI Tell in Your Writing](https://www.senna-filter.com/guides/humanizer-delete-every-ai-tell-in-your-writing). For a similar step-by-step approach to personal writing, try [How to Write a Cover Letter With AI](https://www.senna-filter.com/guides/how-to-write-a-cover-letter-with-ai), and for better prompts in general, see [How to Write a Good Prompt for Claude](https://www.senna-filter.com/guides/how-to-write-a-good-prompt-for-claude).
+
+## Toast checklist
+
+[ ] I wrote down three real moments before using AI.
+[ ] The draft only includes things that actually happened.
+[ ] It sounds like me when I say it out loud.
+[ ] No joke could embarrass the couple or their families.
+[ ] I timed it and it fits the slot I was given.
+[ ] I have a cue card, not a full script.
