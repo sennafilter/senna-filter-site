@@ -86,6 +86,8 @@ Check names, dates, numbers and attachments. Read it out loud once. If it makes 
 
 > **The mistake.** Sending the first draft. A quick read catches wrong names and details Claude made up.
 
+Sending a bio to an event organizer? See [How to Write a Professional Bio With AI (3 Lengths)](https://www.senna-filter.com/guides/how-to-write-a-professional-bio-with-ai).
+
 ## Email checklist
 
 [ ] I used my voice sample.

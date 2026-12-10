@@ -77,6 +77,8 @@ List every phrase in this profile that sounds generic or like marketing copy, an
 Suggest 10 skills to list on my profile for [role], in order of how often they appear in job postings. Only include skills I actually have.
 ```
 
+Need a shorter version for a speaker page or website? See [How to Write a Professional Bio With AI (3 Lengths)](https://www.senna-filter.com/guides/how-to-write-a-professional-bio-with-ai).
+
 ## Profile checklist
 
 [ ] I know who the profile is for.

@@ -1,0 +1,83 @@
+title: How to Write a Professional Bio With AI (3 Lengths)
+cat: career claude
+date: 2026-12-10
+desc: Write a professional bio with Claude or ChatGPT in 20 minutes: one short, one medium and one long version that sound like you and are built on facts.
+lead: One set of facts, three bios (short, medium and long) that sound like a person and not a press release.
+---
+You need a bio more often than you think: a conference page, a company website, a podcast guest form, a panel, a newsletter. Most people stare at a blank page and then write something stiff. AI is good at this job if you give it the facts first and tell it how you want to sound. This guide builds three versions from one set of notes, so you never start from scratch again.
+
+> **Before you start.** Only give AI facts you are happy to make public. Leave out your home address, phone number and anything private. Always read the final bio and check every fact yourself, since AI can quietly add details you never told it.
+
+## New to the words?
+
+- **Third person.** Writing about yourself as "she," "he" or "they," like "Sam leads the support team." Most event and website bios use this.
+- **First person.** Writing as "I." Better for social profiles and personal sites.
+- **Hook.** The first line, the one most people read. It should say what you do and for whom.
+- **Proof point.** One concrete fact that backs up a claim, like a project you led or a result you can verify.
+
+# 1. Collect your raw facts
+
+~ AI can't write what it doesn't know.
+
+**How to do it.** Open a blank note and jot down: your current role, who you help, two or three things you're proud of, past roles that matter, any real credentials, and one thing outside work you're happy to share. Rough bullets are fine.
+
+> **Start here.** Write the facts yourself, even if they're messy. If you ask AI to "write my bio" with nothing else, it will guess, and guesses sound generic or turn out wrong.
+
+# 2. Say who the bio is for
+
+~ A bio for a conference isn't a bio for a client.
+
+**What to decide.** Where will it be used, who will read it, and what should they think after reading it? Also pick first or third person and how long it should be.
+
+# 3. Ask for questions before the draft
+
+~ This is the step that makes it sound like you.
+
+```
+I need a professional bio. Here are my notes: [paste your bullets]. It will be used for [where], and the readers are [who]. I want them to come away thinking [one sentence]. Before you write anything, ask me up to five questions about anything missing or unclear.
+```
+
+**Check it.** Answer the questions honestly and briefly. Your answers often hold the best lines.
+
+# 4. Get all three lengths at once
+
+~ Short, medium and long, built from the same facts.
+
+```
+Using only the facts I've given you, write three versions of my bio in the third person: (1) one sentence of about 25 words, (2) one short paragraph of about 60 words, (3) a longer version of about 150 words. Start each with a hook that says what I do and who I help. Plain, warm language. No buzzwords. Do not add any fact, number, award or employer I didn't mention. If something would make it stronger but you don't have it, tell me what to add.
+```
+
+**What to do next.** Save all three. The short one fits a speaker card or social profile, the medium one fits most websites, and the long one fits a conference program or a press kit.
+
+> **The mistake.** Letting AI add flattery, like "renowned" or "award-winning" when it isn't true. Delete anything you can't back up.
+
+# 5. Make it sound like you
+
+~ Remove the corporate polish.
+
+```
+Here is my bio draft: [paste]. Rewrite it so it sounds like how I talk. Here is a sample of my writing: [paste a few sentences from an email or post you wrote]. Cut any phrase that sounds like a LinkedIn cliché. Keep the facts exactly the same.
+```
+
+If the draft still sounds robotic, the guide [How to Write Emails With Claude (That Don't Sound Like AI)](https://www.senna-filter.com/guides/how-to-write-emails-with-claude) shows how to keep your own voice. For the full online profile, see [How to Rewrite Your LinkedIn Profile With AI](https://www.senna-filter.com/guides/how-to-rewrite-your-linkedin-profile-with-ai).
+
+# 6. Fact-check and trim
+
+~ Five minutes that protect your reputation.
+
+**How to do it.** Read each sentence and ask: is this true, can I prove it, and would I say it out loud? Check job titles, dates and any numbers against your own records. For a deeper habit, read [How to Catch AI When It's Lying](https://www.senna-filter.com/guides/how-to-catch-ai-when-its-lying).
+
+# 7. Set a yearly reminder
+
+~ A bio goes stale.
+
+Once or twice a year, paste in your newest facts and ask AI to update all three lengths. Replace the old versions everywhere they appear.
+
+## Bio checklist
+
+[ ] I wrote my own facts before asking AI.
+[ ] I left out private details.
+[ ] I answered AI's questions.
+[ ] I have a short, medium and long version.
+[ ] I checked every title, date and number.
+[ ] It sounds like me when I read it aloud.
