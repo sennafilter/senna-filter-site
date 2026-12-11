@@ -70,7 +70,7 @@ const llms = [
   '',
   `- [Home](${ORIGIN}/): Who Senna is and what she makes`,
   `- [About](${ORIGIN}/about): Senna's background, from biochemistry to AI strategy and educator`,
-  `- [Courses](${ORIGIN}/courses): "AI From Beginner to Agents", a self-paced course from first prompt to building automations and agents. No coding experience required. Waitlist open, doors open January 4th`,
+  `- [Courses](${ORIGIN}/courses): "AI From Beginner to Agents", a self-paced course from first prompt to building automations and agents. No coding experience required. Waitlist open, doors open January 20th`,
   `- [Guides](${ORIGIN}/guides): Free guides on Claude, ChatGPT, prompting, vibe coding, and AI agents`,
   `- [Work with me](${ORIGIN}/work-with-me): Brand partnerships and keynote speaking inquiries`,
   '',
