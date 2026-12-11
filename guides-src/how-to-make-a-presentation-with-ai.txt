@@ -69,7 +69,7 @@ Here is my material: [paste]. Match it to the outline. For each slide, tell me w
 For each slide, write a short on-slide version (a headline plus at most three short bullets, or a single sentence) and separate speaker notes in a natural spoken voice. Describe what visual would help, such as a simple chart, a photo or a diagram. Keep the notes under 80 words per slide.
 ```
 
-**What to do next.** Read the notes out loud. If a sentence feels stiff in your mouth, rewrite it the way you'd say it. If you want it to sound more like you, give Claude a sample of your own writing first, as in [How to Write Emails With Claude](https://www.senna-filter.com/guides/how-to-write-emails-with-claude).
+**What to do next.** Read the notes out loud. If a sentence feels stiff in your mouth, rewrite it the way you'd say it.
 
 # 6. Get it into slides
 
