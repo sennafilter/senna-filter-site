@@ -76,6 +76,8 @@ const llms = [
   '',
   '## Guides',
   '',
+  `Full text of every guide in one file: ${ORIGIN}/llms-full.txt`,
+  '',
   ...guideLines,
   '',
   '## Contact',
@@ -88,3 +90,23 @@ const llms = [
 ].join('\n');
 fs.writeFileSync(path.join(DIR, 'llms.txt'), llms);
 console.log(`llms.txt written with ${guideLines.length} guides`);
+
+// llms-full.txt: the same guides as llms.txt, but with the full text of each one,
+// so AI tools can read everything in a single request. Rebuilt on every deploy.
+const fullGuides = fs.existsSync(GSRC)
+  ? fs.readdirSync(GSRC).filter(f => f.endsWith('.txt')).map(f => {
+      const raw = fs.readFileSync(path.join(GSRC, f), 'utf8');
+      const m = guideMeta(f);
+      const body = raw.split('\n---\n').slice(1).join('\n---\n').trim();
+      return { m, text: `# ${m.title}\n\nURL: ${ORIGIN}/guides/${m.slug}\nUpdated: ${m.date}\nSummary: ${m.desc}\n\n${body}\n` };
+    }).sort((a, b) => (a.m.date < b.m.date ? 1 : a.m.date > b.m.date ? -1 : a.m.title.localeCompare(b.m.title)))
+  : [];
+const llmsFull = [
+  '# Senna Filter: full text of all guides',
+  '',
+  '> Free plain-English AI guides by Senna (@sennafilter), an AI educator for people without "tech" in their title. Site map and short descriptions: ' + ORIGIN + '/llms.txt',
+  '',
+  ...fullGuides.map(g => g.text + '\n---\n')
+].join('\n');
+fs.writeFileSync(path.join(DIR, 'llms-full.txt'), llmsFull);
+console.log(`llms-full.txt written with ${fullGuides.length} guides`);
