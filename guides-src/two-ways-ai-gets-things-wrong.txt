@@ -1,0 +1,108 @@
+title: Two Ways AI Gets Things Wrong (and Three Ways to Fix It)
+cat: thinking prompting
+date: 2026-12-01
+desc: Hallucinations and reasoning errors are two different mistakes with two different fixes. How to tell which one you're looking at, plus three copy-paste fixes.
+lead: Most people call every AI mistake a hallucination. It's really two different problems, and the fix for one won't help the other.
+---
+When AI gets something wrong, most people say it hallucinated. Sometimes that's true. Sometimes the AI had the right information and used it wrong, and that's a different problem. If you treat them the same, you'll reach for the wrong fix.
+
+Here's how to tell them apart, and what to do about each one.
+
+## New to the words?
+
+- **Hallucination.** When the AI makes up something that sounds right: a source that doesn't exist, a statistic nobody published, a detail about a person that's invented.
+- **Reasoning error.** When the AI has the right information but uses it wrong: it misreads a problem, applies a rule where it doesn't fit, or loses track of a step.
+- **Grounding.** Giving the AI the real source to work from, so it answers from that instead of from memory.
+- **Constraint.** A rule or limit you gave it, like "keep it under 200 words" or "only use these three options."
+
+# 1. The made-up answer
+
+~ Hallucination: it filled in a blank with something that sounds right.
+
+Think of the friend at trivia night who would rather make up an answer than say "I don't know." The AI works a bit like that. It completes a pattern. The pattern says this kind of question gets this kind of answer, so it fills in the slot whether or not the answer is real.
+
+**What it looks like.** A citation to a paper you can't find. A statistic with no source. A biography with details that sound right but aren't. A quote nobody said.
+
+**Where it happens most.** Exact numbers, names, dates, quotes, sources, and anything recent or very niche.
+
+> **The giveaway.** If the wrong part is a fact you could look up, it's usually a hallucination.
+
+# 2. The right info, used wrong
+
+~ Reasoning error: it had what it needed and made a mistake with it.
+
+Think of a student who studied the right chapter and still messes up a step on the test. The knowledge is there. The process went wrong.
+
+**What it looks like.** A math problem read the wrong way. A rule from one situation applied to a case where it doesn't fit. A long, multi-step task where it forgets a rule you gave it halfway through.
+
+**Where it happens most.** Anything with several steps, several rules at once, or numbers that build on each other.
+
+> **The giveaway.** If the facts are fine but the logic, the math or a rule you gave is off, it's usually a reasoning error.
+
+## Which one is it?
+
+Ask yourself what the wrong part is. This quick check tells you which fix to reach for.
+
+| What's wrong | Kind of mistake | Fix to use |
+| A fact, source, stat or quote doesn't exist | Hallucination | Fix 1 |
+| The facts are fine but the math or logic is off | Reasoning error | Fix 2 |
+| It ignored a rule or constraint you gave it | Reasoning error | Fix 2 |
+| You can't tell which one it is | Either | Fix 3 |
+
+> **Why it matters.** Asking an AI to double-check its sources won't help if it just lost track of a step. And telling it to think step by step won't fix a source that doesn't exist.
+
+# Fix 1: Give it the real source
+
+~ For made-up answers. Take away its reason to guess.
+
+The AI makes things up most when it has to answer from memory. So don't make it. Paste the real document into the chat, upload the file, or turn on web search, and tell it to answer only from that.
+
+```
+Answer using only the document I've pasted below. For each point, quote the exact sentence that supports it. If the answer isn't in the document, say "not in the document" instead of guessing.
+
+[paste your document here]
+```
+
+This makes made-up answers much less likely. It doesn't make them impossible, so spot-check a quote or two against the original.
+
+> **Start here.** Take the last time AI gave you a fact you weren't sure about. Paste the real source and ask it again with this prompt.
+
+# Fix 2: Make it work step by step
+
+~ For reasoning errors. Slow it down and make it check the rules.
+
+Reasoning errors happen when the AI rushes to an answer. Make it list the rules first, then work through the problem in order, then check itself before it gives you the final answer.
+
+```
+Before you answer, list every rule and constraint I've given you. Then work through the problem step by step. After each step, check it against the rules. Only then give me the final answer.
+```
+
+For a long task, break it into smaller pieces and check each one before moving on. Asking for the work to be shown usually helps on multi-step problems, and it lets you see exactly where it went wrong.
+
+> **Start here.** Use this the next time you give AI a task with three or more rules, like a budget, a schedule or a formatted report.
+
+# Fix 3: Take a cold second look
+
+~ For when you can't tell which kind of wrong it is, or it really matters.
+
+In the same chat, the AI tends to defend what it already said. Open a brand new chat, paste the answer in cold, and ask it to look for both kinds of mistakes.
+
+```
+Review the answer below for two kinds of mistakes. First, anything stated as fact that you can't back up with a real source. Second, anything where the logic, math or a rule was applied wrong. Point to the exact spot for each one, and tell me which kind it is.
+
+[paste the answer here]
+```
+
+Asking it to name the kind of mistake also teaches you to spot the difference yourself. For more ways to catch confident wrong answers, see [Why AI Lies to You](https://www.senna-filter.com/guides/why-ai-lies-to-you) and [How to Catch AI When It's Lying](https://www.senna-filter.com/guides/how-to-catch-ai-when-its-lying).
+
+> **Start here.** For anything high-stakes, like money, health, legal or something you're about to post, do this check before you trust the answer.
+
+## Before you trust an answer
+
+[ ] I asked myself whether the wrong part was a fact or the logic
+[ ] For a made-up fact, I gave it the real source and made it quote it
+[ ] For a reasoning mistake, I made it list the rules and work step by step
+[ ] For anything high-stakes, I checked it in a fresh chat
+[ ] I spot-checked at least one quote or number against the original
+
+Know which kind of wrong you're looking at, and you'll know what to do about it.

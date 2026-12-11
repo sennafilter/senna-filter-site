@@ -70,7 +70,7 @@ If you want a deeper clean-up, see our guide on [how to write a good prompt for 
 
 Go line by line. Is each date, number and project name true? Could you back it up if your manager asked? Our guide on [how to catch AI when it's lying](https://www.senna-filter.com/guides/how-to-catch-ai-when-its-lying) shows what to look for. Also check your company's rules on using AI for reviews, and whether the tool you're using is approved for work.
 
-> **The mistake.** Submitting the first draft. A made-up number in a self-evaluation can follow you into pay and promotion talks. If you're using this review to make a case for pay, pair it with [how to ask for a raise with AI](https://www.senna-filter.com/guides/how-to-ask-for-a-raise-with-ai).
+> **The mistake.** Submitting the first draft. A made-up number in a self-evaluation can follow you into pay and promotion talks.
 
 ## Self-evaluation checklist
 
