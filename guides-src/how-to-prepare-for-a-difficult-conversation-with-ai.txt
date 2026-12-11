@@ -75,8 +75,6 @@ If your app has voice mode, try it. Hearing your own voice shows you how it soun
 Help me plan what happens after this conversation. If it goes well, what should I do next? If it goes badly, how do I follow up calmly? Write a short message I could send afterward to confirm what we agreed, in plain words.
 ```
 
-For the written follow-up, the [guide on writing emails with Claude](https://www.senna-filter.com/guides/how-to-write-emails-with-claude) helps you keep it short and in your own voice. And if the talk is about pay, see [how to ask for a raise with AI](https://www.senna-filter.com/guides/how-to-ask-for-a-raise-with-ai).
-
 ## What AI can't do here
 
 - It can't know how the real person feels or will respond.

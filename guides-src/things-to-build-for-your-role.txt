@@ -1,0 +1,228 @@
+title: Things to Build for Your Role
+cat: vibe career
+date: 2026-12-01
+desc: Thirty tool ideas for sales, marketing, HR, finance, operations, support, teaching, legal, project management and small business, with a starter prompt for each role.
+lead: You don't need to code. You need a problem you know well. Find your role, pick one idea, paste the prompt.
+---
+The best thing to build with AI is a fix for something you do over and over. That's why the person who knows the problem best is the one who should build it. You already know where the time goes. AI handles the code.
+
+Every role below has three ideas and one starter prompt. Pick one. You don't have to build all thirty.
+
+## New to the words?
+
+- **Tool.** A small working page or app that does one job for you. You open it, use it and keep it.
+- **Prompt.** The instructions you type to Claude. The more specific you are, the better the first version comes out.
+- **Artifact.** The finished tool Claude builds and shows you right in the chat, with real buttons, forms and checklists.
+- **Iterate.** Asking for changes in plain words until it fits. "Make the text bigger" and "add a notes column" both count.
+
+## How every one of these works
+
+1. Find your role below and pick one idea.
+2. Open a new chat in Claude and paste the prompt.
+3. Answer the questions it asks, using a real example from your week.
+4. Ask for changes in plain words until it fits how you work.
+5. When you like it, say "make this a single HTML file I can save and reopen." Download it. That's your tool.
+
+> **Before you start.** Don't paste customer names, employee records, contracts or anything confidential into an AI tool unless your company has approved it. Build with made-up examples first, then check your company's AI policy before you use real information.
+
+# 1. Sales
+
+~ Less prep time, faster follow-up, better practice.
+
+- **Call prep sheet.** Type in a company and what you sell. Get questions to ask, likely objections and a short summary to read before the call.
+- **Follow-up email drafter.** Paste your call notes and get a follow-up in your voice with clear next steps.
+- **Objection practice partner.** Plays a skeptical buyer so you can rehearse the hard questions before the real call.
+
+The prompt:
+
+```
+Build me a call prep tool. I'll type in a company name, the person's role, and what I'm selling: [what you sell]. Give me five questions to ask, three objections they're likely to raise with a short reply for each, and a two-sentence summary I can read right before the call. Ask me what I already know about the company before you start. Clean, light design in one self-contained HTML file.
+```
+
+> **Start here.** Use it on your very next call, then tell Claude what was missing and ask it to add that.
+
+# 2. Marketing
+
+~ Fewer blank pages, more consistency.
+
+- **Content calendar.** Give it your topics and posting days. Get a month of ideas laid out by date, with room to move things around.
+- **Brand voice checker.** Paste a draft and get it back flagged wherever it drifts from your voice, using a short style guide you write once.
+- **Campaign recap page.** Paste your numbers and get a one-page summary with the wins, the misses and what to try next.
+
+The prompt:
+
+```
+Build me a content calendar. I post on [platforms] [how often]. My topics are [topics] and my audience is [audience]. Lay out the next 30 days as a calendar with one idea per post and a short note on the angle. Let me click a post to edit it or move it to another day. Ask me about my voice before you start. One self-contained HTML file.
+```
+
+> **Start here.** Write three sentences describing your brand voice. Paste them in. The checker gets sharper right away.
+
+# 3. HR
+
+~ The same questions, answered once.
+
+- **Onboarding checklist builder.** Pick a role and start date and get a week-by-week checklist for the new hire and their manager.
+- **Policy Q&A page.** Paste in a policy document and get a simple page where people can look up answers in plain language.
+- **Interview question builder.** Type in the role and the skills that matter and get a consistent set of questions with what a good answer sounds like.
+
+The prompt:
+
+```
+Build me an onboarding checklist tool. I'll pick a role and a start date. Give me a week-by-week checklist for the first 30 days, split into things the new hire does, things their manager does and things HR does. Let me check items off and add my own. Ask me about our onboarding process before you build it. One self-contained HTML file.
+```
+
+> **Start here.** Use made-up policy text while you build, then check with your team before you load in the real documents.
+
+# 4. Finance
+
+~ Turn the monthly scramble into a click.
+
+- **Monthly summary writer.** Paste in your spreadsheet export and get a plain-English summary of what changed and why it matters.
+- **Budget vs. actual tracker.** Upload two columns of numbers and see where you're over or under at a glance.
+- **Expense category cleaner.** Paste a messy list of transactions and get them sorted into categories you choose.
+
+The prompt:
+
+```
+Build me a budget vs. actual tracker. I'll paste in my budget and my actual spending by category. Show each category as a bar with how far over or under I am, rank the biggest gaps first, and write a three-sentence plain-English summary at the top. Ask me what my categories are before you build it. One clean HTML page.
+```
+
+> **Start here.** Check any total or percentage the tool gives you against your own spreadsheet before you send it to anyone.
+
+# 5. Operations
+
+~ Fewer handoffs dropped.
+
+- **Process checklist.** Describe a task your team does and get a step-by-step checklist with an owner and a due date for each step.
+- **Handoff template.** A simple form that captures what the next shift or person needs to know, so nothing gets lost.
+- **Weekly status page.** Paste your updates and get a one-page status with what's done, what's blocked and what's next.
+
+The prompt:
+
+```
+Build me a process checklist tool. I'll describe a process my team runs: [process]. Turn it into a step-by-step checklist with a space for who owns each step and when it's due. Let me check steps off, add notes and reset the whole list for the next run. Ask me what usually goes wrong before you build it. One self-contained HTML file.
+```
+
+> **Start here.** Pick the process that causes the most "wait, who was doing that?" moments.
+
+# 6. Customer support
+
+~ Faster, calmer replies.
+
+- **Reply drafter.** Paste a customer message and get a friendly draft reply that follows your tone and your policies.
+- **Common answers page.** Your ten most-asked questions with approved replies, searchable in one click.
+- **Escalation guide.** A short quiz-style page that tells you when to handle something yourself and when to pass it on.
+
+The prompt:
+
+```
+Build me a reply helper for customer support. I'll paste in a customer message. Give me a warm, clear draft reply in this tone: [your tone]. Follow these rules: [your key policies]. Also tell me if this should be escalated and why. Ask me for a few example replies I like before you build it. One self-contained HTML file.
+```
+
+> **Start here.** Never paste real customer names or account details while you're building. Use fake ones.
+
+# 7. Teachers
+
+~ More time with students, less time on formatting.
+
+- **Quiz and worksheet maker.** Type in a topic and a grade level and get a quiz with an answer key.
+- **Lesson plan builder.** Give it a standard and a time limit and get a plan with an opener, an activity and a check for understanding.
+- **Parent update writer.** Turn a few bullet points about a student's week into a kind, clear note home.
+
+The prompt:
+
+```
+Build me a quiz and worksheet maker. I teach [subject] to [grade level]. I'll type in a topic and how many questions I want. Give me a mix of question types with an answer key on a separate tab. Let me click any question to regenerate just that one. Ask me about the reading level of my students first. One self-contained HTML file.
+```
+
+> **Start here.** Leave student names out of anything you paste in. Describe the situation instead.
+
+# 8. Legal
+
+~ Catch the same things every time.
+
+- **Contract clause checklist.** A checklist of the clauses you always look for, with a spot for notes on each one.
+- **Plain-language summarizer.** Paste a clause and get a short explanation a client could read in thirty seconds.
+- **Intake form.** A simple client intake page that asks the right questions in the right order.
+
+The prompt:
+
+```
+Build me a contract review checklist. The contract type is [type]. List the clauses I should always check, such as term, termination, liability, payment and renewal. For each one, give me a short description of what to look for and a notes box. Let me check items off and export the notes. Ask me which clauses matter most to my clients before you build it. One self-contained HTML file.
+```
+
+> **Start here.** Treat it as a memory aid, never as legal advice. Don't paste confidential client documents into any tool your firm hasn't approved.
+
+# 9. Project managers
+
+~ Fewer status meetings.
+
+- **Weekly update writer.** Paste your task list and get a short update for your stakeholders.
+- **Risk tracker.** A simple page to log what could go wrong, how likely it is and who's watching it.
+- **Meeting notes to action items.** Paste messy notes and get a clean list of who's doing what by when.
+
+The prompt:
+
+```
+Build me a meeting notes tool. I'll paste in messy notes from a meeting. Turn them into three sections: decisions made, action items with an owner and a due date, and open questions. If an owner or date is missing, flag it instead of guessing. Let me copy the result as plain text. One self-contained HTML file.
+```
+
+> **Start here.** Run it on the notes from your last meeting and see if it caught anything you missed.
+
+# 10. Small business owners
+
+~ Do the small things without hiring for them.
+
+- **Quote calculator.** Your customers pick what they need and see a price right away, using your rates.
+- **Booking and reminders page.** A simple page for appointments, with reminder messages ready to copy and send.
+- **Weekly numbers page.** Type in sales and costs once a week and see how the month is going.
+
+The prompt:
+
+```
+Build me a quote calculator for my business. I sell [services or products]. My prices are [list your prices and any add-ons]. Let a customer pick what they want and see a total instantly. Add a button that copies the quote as a message I can send. Ask me about my pricing rules, like minimums or discounts, before you build it. One clean HTML file I can put on my website.
+```
+
+> **Start here.** Start with your most common quote, the one you've typed out twenty times.
+
+# Not on the list?
+
+~ Let Claude find the ideas for you.
+
+If your role isn't here, or you want ideas that fit your actual week, describe your job and let Claude suggest what to build.
+
+```
+I work in [your role] at [type of company]. My week usually looks like this: [describe your main tasks]. Here are the parts that take the most time or that I find repetitive: [list them]. Suggest ten small tools I could build with AI to save time on those, ranked from easiest to hardest. For each one, say what it does in one sentence. Then ask me which one to build first.
+```
+
+## Before you call it done
+
+[ ] You picked one idea instead of trying to build all of them
+[ ] You built it with real details from your week, not placeholders
+[ ] You asked for at least one change so it fits how you actually work
+[ ] You kept confidential information out of it until you checked your company's AI policy
+[ ] You saved it as a single HTML file you can reopen
+
+## Prompts to try
+
+Copy, paste, swap the brackets.
+
+### Update it later
+
+```
+Here's my [tool name] file. Update it with this change: [what you want different]. Keep the design the same.
+```
+
+### Make it easier to use on your phone
+
+```
+Make this layout work well on a phone screen. Bigger buttons, one column, nothing cut off.
+```
+
+### Fix something that looks off
+
+```
+The [section] doesn't look right. [Describe what you see]. Fix it and keep everything else the same.
+```
+
+You know the problem better than anyone. Build the fix.

@@ -4,6 +4,8 @@ date: 2026-09-03
 desc: The one question that tells you which one you actually need, before you build the wrong thing.
 lead: The one question that tells you which one you actually need — before you build the wrong thing.
 ---
+> **Short answer.** Ask whether the task needs to happen the same way, with the same steps, every time. If yes, you need an automation. If the next step depends on what it finds along the way, that's when an agent earns its place.
+
 Most people think they need to build an agent. A lot of the time, they really just need an automation. And when you get that wrong, you're not only overcomplicating things — you end up with something slower, pricier, and less predictable than the simple version would've been. This is the whole framework I use to decide, in plain English, with real examples of each.
 
 ## Start with the words

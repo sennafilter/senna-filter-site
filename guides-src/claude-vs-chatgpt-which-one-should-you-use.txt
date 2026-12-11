@@ -4,6 +4,8 @@ date: 2026-11-10
 desc: Stop reading comparisons. Here's a 10-minute test that shows which AI fits the way you work, plus when to use each one.
 lead: Stop reading comparisons. Here's a 10-minute test that shows which AI fits the way you work, plus when to use each one.
 ---
+> **Short answer.** Neither is the winner for everyone. Pick three real tasks from your week, give both the identical prompt, score the results and keep the one you'd open again tomorrow. It takes about ten minutes.
+
 Every few weeks a new article says one of them is the winner. The honest answer is that both are good, both change constantly, and the better one depends on what you do all day. Instead of trusting a list that's out of date by the time you read it, run a short test with your own work. You'll know in ten minutes.
 
 ## New to the words?
