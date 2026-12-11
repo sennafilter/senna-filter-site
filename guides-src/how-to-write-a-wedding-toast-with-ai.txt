@@ -76,7 +76,7 @@ Turn my final toast into a cue card: one short line per section, with the first 
 
 > **The mistake.** Reading the AI draft word for word. If it doesn't sound like you when you say it, change the words until it does.
 
-For more on keeping AI writing from sounding robotic, see [Humanizer: Delete Every AI Tell in Your Writing](https://www.senna-filter.com/guides/humanizer-delete-every-ai-tell-in-your-writing). For a similar step-by-step approach to personal writing, try [How to Write a Cover Letter With AI](https://www.senna-filter.com/guides/how-to-write-a-cover-letter-with-ai), and for better prompts in general, see [How to Write a Good Prompt for Claude](https://www.senna-filter.com/guides/how-to-write-a-good-prompt-for-claude).
+For more on keeping AI writing from sounding robotic, see [Humanizer: Delete Every AI Tell in Your Writing](https://www.senna-filter.com/guides/humanizer-delete-every-ai-tell-in-your-writing).
 
 ## Toast checklist
 
