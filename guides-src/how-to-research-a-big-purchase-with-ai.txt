@@ -1,0 +1,103 @@
+title: How to Research a Big Purchase With AI
+cat: life claude
+date: 2026-12-03
+desc: How to research a big purchase with Claude or ChatGPT: sort needs from wants, compare products and read reviews, then verify prices and specs yourself.
+lead: Use AI to turn a pile of tabs into a short list and a clear decision, without trusting it on prices or specs.
+---
+Buying a laptop, a mattress or a washing machine means a lot of tabs, a lot of opinions and a nagging fear of picking wrong. AI is useful here, but not as an oracle. It is good at helping you work out what you actually need, building a fair comparison and asking the questions you forgot. It is not a reliable source for today's price, whether something is in stock or what a spec sheet says. So the method is simple: let AI organize your thinking, and check the facts on the seller's own page.
+
+> **Before you start.** Keep your address and payment info out of your chats. This guide is general education, not financial advice.
+
+## New to the words?
+
+- **Must-have.** Something the product has to do, or it's a no.
+- **Nice-to-have.** Something you'd like but could live without.
+- **Spec sheet.** The manufacturer's list of facts about a product, like size, weight or battery life.
+- **Dealbreaker.** A flaw that would make you return the item.
+
+# 1. Write down what you need first
+
+~ Shop for your life, not for the product page.
+
+**How to do it.** Before you look at a single product, tell Claude what the item is for. Most bad purchases come from buying features you never use.
+
+```
+I'm thinking about buying a [type of product]. Here's how I'll use it: [who uses it, how often, where]. My budget is [range]. Ask me up to eight questions that would change which product is right for me, one at a time, and wait for my answer each time.
+```
+
+> **Start here.** Answer the questions honestly, even the awkward ones like "will you really use that feature?"
+
+# 2. Turn your answers into a requirements list
+
+~ Must-haves, nice-to-haves and dealbreakers on one page.
+
+```
+Based on my answers, make a short list in three groups: must-haves, nice-to-haves and dealbreakers. Keep it to one page. Tell me which of my requirements might push the price up, and which I could relax to save money.
+```
+
+**Check it.** Read the list and fix anything that doesn't sound like you. This list is your filter for everything that follows.
+
+# 3. Ask for categories, then a short list
+
+~ Don't ask "what's the best one?" Ask what kinds exist.
+
+**What it is.** Many products come in types, like front-loading versus top-loading. Understanding the types first stops you comparing things that aren't comparable.
+
+```
+Explain the main types of [product] in plain English, with the pros and cons of each for someone with my requirements list. Then suggest three to five specific models or brands to look into. Remind me that you may not know the newest models, so I need to confirm what's currently sold.
+```
+
+> **The mistake.** Treating the model names AI gives you as a final answer. They are leads to research, and some may be discontinued or renamed.
+
+# 4. Build a comparison table from real pages
+
+~ Bring the facts to the AI, not the other way round.
+
+**How to do it.** Open the official product pages for your short list. Copy the specs and price from each, and paste them in. If your chatbot has a web search feature, you can also ask it to look things up, but still open the sources it cites.
+
+```
+Here are the specs and prices I copied from the official pages for three products: [paste]. Make a table comparing them against my requirements list. Mark each must-have as met, not met or unclear. Don't add any facts that aren't in what I pasted.
+```
+
+**Check it.** Anything marked "unclear" is a question for the seller or a gap in the page.
+
+# 5. Read reviews with a skeptical filter
+
+~ Reviews are useful, but not all of them are honest or relevant.
+
+**What to do.** Paste a handful of reviews, both good and bad, from different sites. Ask AI to look for patterns, not verdicts.
+
+```
+Here are reviews I copied for [product]: [paste]. Group the complaints and praise into themes. Tell me which complaints are about my dealbreakers. Point out reviews that look vague, repetitive or promotional, and explain why. Don't tell me whether to buy.
+```
+
+AI cannot reliably tell a fake review from a real one, so treat that part as a prompt to look closer, not proof. Pay most attention to specific, repeated complaints.
+
+# 6. Ask what could go wrong
+
+~ The cheapest way to avoid regret.
+
+```
+I'm leaning toward [product]. Play devil's advocate. What are the most common reasons people return or regret this kind of purchase? What should I check before buying, like return policy, warranty, size, compatibility or running costs?
+```
+
+Then check the return policy and warranty on the seller's website. Details change, so don't rely on what a chatbot remembers.
+
+# 7. Make the call, on paper
+
+~ A decision is a short sentence.
+
+Write your pick, the price you'll pay, the date you'll decide by and the reason. If two options are tied, pick the one with the better return policy.
+
+> **Reality check.** AI can be confidently wrong about specs and prices. For the habits that catch this, see [How to Catch AI When It's Lying](https://www.senna-filter.com/guides/how-to-catch-ai-when-its-lying). And if the purchase affects your monthly spending, [How to Make a Budget With Claude](https://www.senna-filter.com/guides/how-to-make-a-budget-with-claude) can show how it fits.
+
+Not sure which assistant to use for this? See [Claude vs ChatGPT: Which One Should You Use?](https://www.senna-filter.com/guides/claude-vs-chatgpt-which-one-should-you-use).
+
+## Purchase research checklist
+
+[ ] I wrote down how I'll actually use the product.
+[ ] I have a list of must-haves, nice-to-haves and dealbreakers.
+[ ] I checked prices and specs on the official pages.
+[ ] I read reviews for patterns, not verdicts.
+[ ] I checked the return policy and warranty.
+[ ] I wrote down my decision and the date I'll decide by.

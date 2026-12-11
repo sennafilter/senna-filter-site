@@ -73,6 +73,8 @@ Download the new transactions, paste them in and ask "How did I do against my bu
 
 Want to dig deeper into any spreadsheet, not just bank files? See [How to Analyze a Spreadsheet With Claude](https://www.senna-filter.com/guides/how-to-analyze-a-spreadsheet-with-claude).
 
+Planning a big purchase? [How to Research a Big Purchase With AI](https://www.senna-filter.com/guides/how-to-research-a-big-purchase-with-ai) helps you compare options before you spend.
+
 ## Budget checklist
 
 [ ] I removed account numbers from my files.
