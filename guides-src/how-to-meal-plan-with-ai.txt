@@ -4,6 +4,8 @@ date: 2026-11-15
 desc: Plan a week of dinners around your tastes, budget and schedule, and turn it into one grocery list.
 lead: Plan a week of dinners around your tastes, budget and schedule, and turn it into one grocery list.
 ---
+> **Short answer.** Tell the AI your real constraints (nights you'll cook, people, time, budget, equipment, foods to avoid), ask for meals that share ingredients, then have it turn the plan into a grocery list sorted by store section. Read each recipe before you cook it.
+
 The hardest part of dinner isn't cooking. It's deciding, at 6 p.m., with nothing planned. A meal plan fixes that, but most people quit making them because it takes an hour to find recipes and write the list. AI does both in a couple of minutes. You give it the rules of your life, and it gives you the week.
 
 > **A note on health.** If you have allergies, a medical condition or specific dietary needs, check the plan with your doctor or dietitian. AI can get ingredients and nutrition details wrong.
