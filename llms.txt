@@ -6,7 +6,7 @@
 
 - [Home](https://www.senna-filter.com/): Who Senna is and what she makes
 - [About](https://www.senna-filter.com/about): Senna's background, from biochemistry to AI strategy and educator
-- [Courses](https://www.senna-filter.com/courses): "AI From Beginner to Agents", a self-paced course from first prompt to building automations and agents. No coding experience required. Waitlist open, doors open January 4th
+- [Courses](https://www.senna-filter.com/courses): "AI From Beginner to Agents", a self-paced course from first prompt to building automations and agents. No coding experience required. Waitlist open, doors open January 20th
 - [Guides](https://www.senna-filter.com/guides): Free guides on Claude, ChatGPT, prompting, vibe coding, and AI agents
 - [Work with me](https://www.senna-filter.com/work-with-me): Brand partnerships and keynote speaking inquiries
 
