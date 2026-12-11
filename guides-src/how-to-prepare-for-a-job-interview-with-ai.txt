@@ -4,6 +4,8 @@ date: 2026-11-13
 desc: Practice real questions, build your stories and run a mock interview with Claude, step by step.
 lead: Practice real questions, build your stories and run a mock interview with Claude, step by step.
 ---
+> **Short answer.** Give Claude the job posting and your resume, ask for the likely questions, build five reusable stories from your real experience, then run a mock interview where it asks one question at a time and gives feedback after each answer.
+
 Most people prepare for interviews by reading the job posting once and hoping for the best. A better way is to practice out loud against realistic questions, with something that pushes back. Claude can play the interviewer, find the weak spots in your answers and help you build a few strong stories you can reuse. It takes about an hour.
 
 ## New to the words?
