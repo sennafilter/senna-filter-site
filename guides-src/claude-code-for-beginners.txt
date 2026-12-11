@@ -4,6 +4,8 @@ date: 2026-11-17
 desc: What Claude Code is, how to start it, and how to build and change a small project, with no coding background.
 lead: What Claude Code is, how to start it, and how to build and change a small project, with no coding background.
 ---
+> **Short answer.** Claude Code is Claude working inside a folder on your computer: you describe what you want in plain English and it creates and edits the files. Start with an empty folder, install it from Anthropic's page, ask for one small page and change it by asking.
+
 Claude Code is Claude working inside a folder on your computer. Instead of copying code out of a chat window, you ask in plain English and Claude creates and edits the files itself. It sounds technical, but if you can describe what you want, you can use it. This guide takes you from nothing to a small working page. Installation steps change, so use Anthropic's own instructions for the install itself.
 
 ## New to the words?
