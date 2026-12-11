@@ -56,7 +56,7 @@ Quiz me on this material, one question at a time. Start easy and get harder. Wai
 Turn this material into 30 flashcards. Format them as a two-column table with the question on the left and the answer on the right. Keep each answer under 20 words. Skip anything that isn't likely to be tested.
 ```
 
-If your flashcard app imports CSV files, ask Claude to put the cards in that format.
+If your flashcard app imports CSV files, ask Claude to put the cards in that format. Learning a language? See [how to learn a language with AI](https://www.senna-filter.com/guides/how-to-learn-a-language-with-ai).
 
 # 5. Make a plan to the exam date
 
@@ -73,6 +73,8 @@ My exam is on [date] and I can study [hours] a week. Based on these topics, make
 Cross-check anything that matters, like formulas, dates, dosages and definitions, against your textbook or course. If Claude and your notes disagree, trust the course material and ask Claude why they differ.
 
 > **The mistake.** Studying only from AI's summary. Use it to organize and test yourself, then go back to the original material for the details.
+
+Got a long reading assignment or report to get through first? See [How to Summarize a Long Document or PDF With Claude](https://www.senna-filter.com/guides/how-to-summarize-a-long-document-with-claude).
 
 ## Study checklist
 

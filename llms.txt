@@ -12,9 +12,7 @@
 
 ## Guides
 
-- [How to Research a Big Purchase With AI](https://www.senna-filter.com/guides/how-to-research-a-big-purchase-with-ai): How to research a big purchase with Claude or ChatGPT: sort needs from wants, compare products and read reviews, then verify prices and specs yourself.
-- [Things to Build for Your Role](https://www.senna-filter.com/guides/things-to-build-for-your-role): Thirty tool ideas for sales, marketing, HR, finance, operations, support, teaching, legal, project management and small business, with a starter prompt for each role.
-- [Two Ways AI Gets Things Wrong (and Three Ways to Fix It)](https://www.senna-filter.com/guides/two-ways-ai-gets-things-wrong): Hallucinations and reasoning errors are two different mistakes with two different fixes. How to tell which one you're looking at, plus three copy-paste fixes.
+- [How to Make a Presentation With AI (Without Boring Slides)](https://www.senna-filter.com/guides/how-to-make-a-presentation-with-ai): Turn a rough idea into a clear slide outline, a speaker script and a deck you can present, using Claude or ChatGPT plus the slide tool you already use.
 - [How to Write a Cover Letter With AI (That Sounds Like You)](https://www.senna-filter.com/guides/how-to-write-a-cover-letter-with-ai): Write a cover letter with Claude or ChatGPT from your real experience and the job posting, then edit it until it sounds like you, not a robot.
 - [Install Claude Code: The Setup Guide](https://www.senna-filter.com/guides/install-claude-code): How to install Claude Code on Mac or Windows, sign in, and start your first session. No coding background needed.
 - [What Not to Paste Into ChatGPT or Claude at Work](https://www.senna-filter.com/guides/what-not-to-paste-into-chatgpt-or-claude-at-work): Is it safe to put work info into ChatGPT or Claude? A plain-English check for what to keep out, how to swap in safe stand-ins, and who to ask.
