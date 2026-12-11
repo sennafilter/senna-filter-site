@@ -4,6 +4,8 @@ date: 2026-11-15
 desc: Build a day-by-day itinerary from your preferences and bookings, and avoid the mistakes AI makes with travel details.
 lead: Build a day-by-day itinerary from your preferences and bookings, and avoid the mistakes AI makes with travel details.
 ---
+> **Short answer.** Describe the trip and your pace, paste in your confirmed bookings, and let Claude draft a day-by-day plan with a backup for each day. Then check hours, prices and reservations on official sources, because AI can get those wrong.
+
 Planning a trip usually means thirty open tabs and a half-finished note. AI is good at the part that takes the longest: turning your preferences into a realistic plan. It's not good at knowing today's opening hours, prices or whether a restaurant still exists. So the method is to let Claude draft and organize, and to check the facts yourself. This guide shows you how.
 
 ## New to the words?

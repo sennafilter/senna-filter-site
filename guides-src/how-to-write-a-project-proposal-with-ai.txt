@@ -73,7 +73,7 @@ Act as a busy, skeptical manager reading this proposal. What are the three bigge
 
 ~ The last pass is human.
 
-Read it out loud. Cut any sentence you wouldn't say to a coworker. Check every date, number and name yourself. If you want a stronger starting point for tone, try the voice tips in [How to Write Emails With Claude](https://www.senna-filter.com/guides/how-to-write-emails-with-claude).
+Read it out loud. Cut any sentence you wouldn't say to a coworker. Check every date, number and name yourself.
 
 After it's approved, [How to Turn Meeting Notes Into Action Items With AI](https://www.senna-filter.com/guides/how-to-turn-meeting-notes-into-action-items-with-ai) helps you keep the project moving.
 
