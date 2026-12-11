@@ -68,8 +68,6 @@ If it sounds too harsh or too soft, say so. Tone is easy to adjust, and the fact
 Give me two versions of this letter: one friendlier and one more formal. Keep every fact and the request the same.
 ```
 
-For help keeping your own voice, see [how to write emails with Claude](https://www.senna-filter.com/guides/how-to-write-emails-with-claude).
-
 # 6. Protect your privacy, then send and follow up
 
 ~ Share only what the company needs.

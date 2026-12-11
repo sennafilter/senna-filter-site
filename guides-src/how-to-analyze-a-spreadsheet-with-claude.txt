@@ -4,6 +4,8 @@ date: 2026-11-19
 desc: Upload a spreadsheet, ask questions in plain English and get trends, totals and charts, plus how to check Claude's math before you trust it.
 lead: Upload a spreadsheet, ask questions in plain English and get trends, totals and charts, plus how to check Claude's math before you trust it.
 ---
+> **Short answer.** Clean up the headings and remove sensitive data, upload the file, ask Claude to describe it before analyzing anything, then ask one plain-English question at a time and have it name the rows and columns it used so you can check.
+
 You have a spreadsheet full of numbers and a vague feeling there's something useful in it. Maybe it's sales, expenses, survey answers or a class roster. You don't need to know a single formula to dig into it. You can ask Claude questions the way you'd ask a coworker, then check the answers. This guide walks through it step by step, with prompts you can copy.
 
 > **A note on honesty.** This is general education, not professional financial or business advice. If the numbers drive a real decision, have someone who knows the subject look over the result.
