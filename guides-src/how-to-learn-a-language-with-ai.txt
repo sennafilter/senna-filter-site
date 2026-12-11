@@ -1,0 +1,90 @@
+title: How to Learn a Language With AI (Without Just Translating)
+cat: life claude
+date: 2026-11-29
+desc: Use Claude or ChatGPT as a patient conversation partner and tutor: set your level, practice real situations, get corrected and build a weekly routine.
+lead: Use AI as a tutor that never gets tired of your mistakes: set your level, practice real conversations, get corrected and keep a simple weekly routine.
+---
+Most people use AI for a language the same way they use a translator: type English, get Spanish, move on. You get the sentence and learn nothing. The better use is practice. AI will chat with you at 11pm, never sighs when you get it wrong, and can match its speed to yours. This guide sets that up in a few prompts, whether you're starting from zero or dusting off school French.
+
+> **A note on limits.** AI is a good practice partner, not a full course. It can make mistakes, and it may not know how people talk in your target region. Use it alongside a course, an app or real people when you can.
+
+## New to the words?
+
+- **Target language.** The language you're learning.
+- **Level.** How much you can handle now. Beginners often call this A1 or A2, and more advanced learners B1 and up, but plain words ("I know about 100 words") work fine.
+- **Role-play.** Asking AI to act as someone in a real situation, like a waiter or a landlord, so you can practice that conversation.
+
+# 1. Tell it who you are
+
+~ AI can't pitch the lesson if it doesn't know your level.
+
+**How to do it.** Start every new chat with a short profile. Claude doesn't carry memory between separate chats unless you set that up, so keeping this text handy saves time. A [Claude Project](https://www.senna-filter.com/guides/what-is-a-claude-project-and-how-to-set-one-up) is a good place to store it.
+
+```
+I'm learning [language]. My level: [for example, "complete beginner" or "I can order food and talk about my day, but I get stuck on past tense"]. My goal: [travel in 3 months, talk to my in-laws, a work move]. I can practice about [minutes] a day. Act as my tutor. Keep your sentences short and simple for my level, and ask me one question at a time.
+```
+
+> **Start here.** Be honest about your level. If you say "intermediate" and you're not, you'll just feel lost.
+
+# 2. Practice a real situation
+
+~ Pick a scene you'll actually face.
+
+```
+Let's role-play. You're [a waiter in a café in Madrid]. I'm a customer. Speak only in [language], using simple words. If I make a mistake, finish the scene first and then show me what I got wrong. Start by greeting me.
+```
+
+**Why it works.** Practicing the exact conversation you're nervous about is far more useful than random vocabulary lists.
+
+**If it's too hard.** Say "slower and simpler" or "give me an English hint in brackets after each line."
+
+# 3. Get corrected the useful way
+
+~ Fixes plus reasons, not just a rewrite.
+
+```
+Here's a paragraph I wrote in [language]: [paste]. Correct it, then list my three most common mistakes and explain each one in plain English. Finish with two short exercises on my biggest mistake.
+```
+
+Ask for corrections at the end of a chat, not every sentence. Stopping every few words kills the flow of a conversation.
+
+# 4. Learn words you'll actually use
+
+~ Build vocabulary from your life.
+
+```
+Give me 15 words and phrases I'd need for [a week in Lisbon / my job in healthcare / talking about my kids]. For each, give a short example sentence and how it's pronounced in plain spelling. Then quiz me on them, one at a time.
+```
+
+If you want flashcards, ask for a two-column table you can paste into your flashcard app. The [study guide](https://www.senna-filter.com/guides/how-to-study-with-claude) has more on quizzing yourself.
+
+# 5. Ask "why", not just "what"
+
+~ Grammar is easier when someone explains it.
+
+```
+Explain the difference between [two things you mix up, like "ser" and "estar"] like I'm new to grammar. Use three short examples, then ask me to fill in the blanks in five sentences.
+```
+
+**When to be careful.** Grammar rules and regional word choices are where AI is most likely to slip. Check anything that matters in a textbook, a dictionary or with someone who speaks the language. The guide on [catching AI when it's wrong](https://www.senna-filter.com/guides/how-to-catch-ai-when-its-lying) shows how.
+
+# 6. Make it a routine
+
+~ Short and regular beats long and rare.
+
+```
+Build me a 4-week plan for [language] with [minutes] a day. Each week should mix speaking practice, new words, a short writing task and a review of my earlier mistakes. Keep each day to one clear task.
+```
+
+Many tools have voice mode, which is worth trying so you practice speaking out loud, not just typing. Check each app's own help page for what's available on your plan. For the bigger picture of learning anything on a schedule, see [how to learn a new skill with Claude in 30 days](https://www.senna-filter.com/guides/how-to-learn-a-new-skill-with-claude).
+
+> **The mistake.** Practicing only with AI. It's patient and always available, which makes it easy to hide there. Talk to a real person when you're ready, even once a week.
+
+## Language checklist
+
+[ ] I gave AI my level, goal and daily time.
+[ ] I practiced a real situation, not random sentences.
+[ ] I asked for corrections with reasons.
+[ ] I built vocabulary from my own life.
+[ ] I checked tricky grammar somewhere other than AI.
+[ ] I have a daily plan and one real conversation on the calendar.
