@@ -73,7 +73,7 @@ Write a short note to send with the agenda. Say why we're meeting, what I need f
 Here's last week's agenda and my notes on what happened. Write this week's agenda: carry over anything unfinished, add [new topics], and drop anything resolved. Same format.
 ```
 
-Afterwards, [turn your notes into action items](https://www.senna-filter.com/guides/how-to-turn-meeting-notes-into-action-items-with-ai) so the next agenda starts from real follow-ups. If your prompts come back vague, [writing a better prompt](https://www.senna-filter.com/guides/how-to-write-a-good-prompt-for-claude) helps, and [writing emails with Claude](https://www.senna-filter.com/guides/how-to-write-emails-with-claude) covers the invite.
+Afterwards, [turn your notes into action items](https://www.senna-filter.com/guides/how-to-turn-meeting-notes-into-action-items-with-ai) so the next agenda starts from real follow-ups.
 
 ## Meeting checklist
 
