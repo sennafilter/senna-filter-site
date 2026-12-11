@@ -86,6 +86,9 @@ Check names, dates, numbers and attachments. Read it out loud once. If it makes 
 
 > **The mistake.** Sending the first draft. A quick read catches wrong names and details Claude made up.
 
+
+Need to pitch an idea at work? See [How to Write a Project Proposal With AI](https://www.senna-filter.com/guides/how-to-write-a-project-proposal-with-ai).
+
 ## Email checklist
 
 [ ] I used my voice sample.

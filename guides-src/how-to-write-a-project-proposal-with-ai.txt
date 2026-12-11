@@ -1,0 +1,90 @@
+title: How to Write a Project Proposal With AI (One Page)
+cat: prompting career
+date: 2026-12-11
+desc: Turn a rough idea into a clear one-page project proposal your manager can say yes to, with copy-paste prompts for every section.
+lead: Turn a rough idea into a clear one-page project proposal your manager can say yes to, with copy-paste prompts for every section.
+---
+Good ideas die in vague proposals. Most people either write ten pages nobody reads or a single line nobody can approve. AI is useful here because it can structure your thinking and tighten your words, but only you know the real problem, the real people and the real constraints. This guide shows how to use Claude or ChatGPT to get to a one-page proposal that a busy person can read in two minutes and answer yes, no or "tell me more."
+
+> **Before you start.** Don't paste confidential company data, customer names or anything your employer says is off limits into an AI tool. Use placeholders like [Client A] and fill in the details yourself. See [What Not to Paste Into ChatGPT or Claude at Work](https://www.senna-filter.com/guides/what-not-to-paste-into-chatgpt-or-claude-at-work) first if you're unsure.
+
+## New to the words?
+
+- **Proposal.** A short document that asks for a decision: approve this, fund this, let me try this.
+- **Scope.** What the project includes, and just as important, what it doesn't.
+- **Stakeholder.** Anyone who is affected by the project or has to approve it.
+- **Success measure.** How you'll know it worked. A number, a date or a clear before-and-after.
+
+# 1. Brain-dump the idea first
+
+~ Don't ask for a proposal yet. Ask for questions.
+
+**How to do it.** Write three or four messy sentences: what's wrong today, what you'd like to do, and who it helps. Then let the AI interview you so the gaps show up before the reader finds them.
+
+```
+I want to propose a project at work. Here's my rough idea: [paste your messy notes]. Don't write anything yet. Ask me up to 8 questions, one at a time, that a skeptical manager would ask. Start with the most important.
+```
+
+**Check it.** If you can't answer a question, that's a gap in the idea, not in the prompt. Go find the answer.
+
+> **Start here.** Answer the questions in your own words, even badly. Your real details are what make the proposal convincing.
+
+# 2. Pin down the problem in two sentences
+
+~ If the problem is fuzzy, the whole proposal is.
+
+```
+Based on my answers, write the problem in two sentences: who is affected, what keeps going wrong, and what it costs in time, money or frustration. Only use facts I gave you. If a number is missing, put [NEED NUMBER] instead of guessing.
+```
+
+**What to do next.** Replace every [NEED NUMBER] with something you can back up, or take the claim out. Never let the AI invent a statistic.
+
+# 3. Draft the one-page structure
+
+~ Six short sections is enough.
+
+```
+Draft a one-page project proposal with these sections: Summary (2 sentences), Problem, Proposed solution, What's in and out of scope, Timeline in simple phases, and What I need from you (people, budget, time or a decision). Use plain language, short sentences and no buzzwords. Only use details I gave you and mark anything you assumed with [CHECK].
+```
+
+**How to read it.** Look at "What I need from you." A proposal without a clear ask is just an essay.
+
+# 4. Add the risks and a success measure
+
+~ This is what makes a reader trust you.
+
+```
+Add two sections. First, Risks: list the three most likely things that could go wrong and one simple way to handle each. Second, Success: suggest two ways we could measure whether this worked after 30 and 90 days. Keep each under three lines.
+```
+
+> **The mistake.** Leaving risks out to look confident. Readers notice, and they assume you haven't thought about them.
+
+# 5. Test it with a skeptic
+
+~ Find the weak spots before your boss does.
+
+```
+Act as a busy, skeptical manager reading this proposal. What are the three biggest objections you'd raise? What would make you say no? Then suggest how I could answer each one in a sentence.
+```
+
+**What to do next.** Add the best answers to the proposal. Keep it to one page.
+
+# 6. Make it sound like you
+
+~ The last pass is human.
+
+Read it out loud. Cut any sentence you wouldn't say to a coworker. Check every date, number and name yourself. If you want a stronger starting point for tone, try the voice tips in [How to Write Emails With Claude](https://www.senna-filter.com/guides/how-to-write-emails-with-claude).
+
+After it's approved, [How to Turn Meeting Notes Into Action Items With AI](https://www.senna-filter.com/guides/how-to-turn-meeting-notes-into-action-items-with-ai) helps you keep the project moving.
+
+> This guide is general education, not professional advice. Follow your own company's rules for proposals and approvals.
+
+## Proposal checklist
+
+[ ] I answered the AI's questions in my own words.
+[ ] The problem is two sentences and backed by facts I can verify.
+[ ] Every [NEED NUMBER] and [CHECK] is resolved.
+[ ] The proposal says exactly what I need and by when.
+[ ] I listed risks and a success measure.
+[ ] I removed confidential details I shouldn't share.
+[ ] It fits on one page and sounds like me.
