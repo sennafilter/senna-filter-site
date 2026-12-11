@@ -4,6 +4,8 @@ date: 2026-11-12
 desc: Match your resume to any job posting in 15 minutes without making things up, with the prompts to do it.
 lead: Match your resume to any job posting in 15 minutes without making things up, with the prompts to do it.
 ---
+> **Short answer.** Build a master resume of everything true about your work, compare it to the job posting, then have Claude reorder and reword using only what's in that master resume. Never let it add a skill, number or title you can't back up.
+
 Sending the same resume to every job is the fastest way to get ignored. Tailoring it by hand takes an hour each time, so most people skip it. Claude can do the first pass in minutes. The rule is simple: it can reword and reorder what's true about you, but it should never invent anything. This guide shows how to keep it honest.
 
 ## New to the words?

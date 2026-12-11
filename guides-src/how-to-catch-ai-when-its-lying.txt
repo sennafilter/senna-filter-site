@@ -4,6 +4,8 @@ date: 2026-07-17
 desc: The full list: why AI answers wrong with total confidence, and exactly what to do about it.
 lead: The full list — why it happens, and exactly what to do about it.
 ---
+> **Short answer.** AI guesses most when you ask for a stat, name, date, source or anything recent or niche. Ask it to show and re-check its sources, tell it "I don't know" is an acceptable answer, and verify anything important in a fresh chat.
+
 AI answers wrong questions with total confidence. Once you know the one reason why, it gets so much easier to catch.
 
 Here's the part almost nobody talks about, and Anthropic published it themselves: there's a setting inside the model that's basically "I don't know," and it's on by default. But the second the model even halfway recognizes your topic, that setting flips off — because it's also trained to be maximally helpful. So instead of "I'm not sure," it just answers. Confidently. Even without the facts to back it up. It's not that it doesn't know. It forgot it was allowed to say so.
