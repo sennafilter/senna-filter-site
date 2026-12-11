@@ -59,8 +59,6 @@ Using only the facts I've given you, write three versions of my bio in the third
 Here is my bio draft: [paste]. Rewrite it so it sounds like how I talk. Here is a sample of my writing: [paste a few sentences from an email or post you wrote]. Cut any phrase that sounds like a LinkedIn cliché. Keep the facts exactly the same.
 ```
 
-If the draft still sounds robotic, the guide [How to Write Emails With Claude (That Don't Sound Like AI)](https://www.senna-filter.com/guides/how-to-write-emails-with-claude) shows how to keep your own voice. For the full online profile, see [How to Rewrite Your LinkedIn Profile With AI](https://www.senna-filter.com/guides/how-to-rewrite-your-linkedin-profile-with-ai).
-
 # 6. Fact-check and trim
 
 ~ Five minutes that protect your reputation.
