@@ -79,8 +79,6 @@ Share it with your manager, not the whole team, unless they ask you to.
 
 Read the letter out loud. Confirm the date, your name, and the right person in the "to" line. Send it from your work email if that is what your company expects, and keep a copy for yourself. Finally, check your next steps in the official policy: final pay, benefits and returning equipment.
 
-If you're also weighing pay at your current job first, see [How to Ask for a Raise With AI](https://www.senna-filter.com/guides/how-to-ask-for-a-raise-with-ai). For the wording of the email itself, [How to Write Emails With Claude](https://www.senna-filter.com/guides/how-to-write-emails-with-claude) helps you keep it human. And if your next job isn't lined up yet, start with [How to Write a Cover Letter With AI](https://www.senna-filter.com/guides/how-to-write-a-cover-letter-with-ai).
-
 ## Resignation checklist
 
 [ ] I checked my contract or handbook for notice rules.
