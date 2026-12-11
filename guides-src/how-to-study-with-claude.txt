@@ -56,7 +56,7 @@ Quiz me on this material, one question at a time. Start easy and get harder. Wai
 Turn this material into 30 flashcards. Format them as a two-column table with the question on the left and the answer on the right. Keep each answer under 20 words. Skip anything that isn't likely to be tested.
 ```
 
-If your flashcard app imports CSV files, ask Claude to put the cards in that format.
+If your flashcard app imports CSV files, ask Claude to put the cards in that format. Learning a language? See [how to learn a language with AI](https://www.senna-filter.com/guides/how-to-learn-a-language-with-ai).
 
 # 5. Make a plan to the exam date
 
