@@ -86,7 +86,7 @@ Save your best update as a template. Next Friday, paste last week's update and t
 Here is last week's status update and this week's raw notes. Write this week's update in the same format and length. Carry over any blocker that is still open and say whether it changed. Don't repeat items that were finished last week.
 ```
 
-If you do this often, put your instructions in a Claude Project so you only paste the notes. [What Is a Claude Project and How to Set One Up](https://www.senna-filter.com/guides/what-is-a-claude-project-and-how-to-set-one-up) walks through it. For the follow-up after meetings, see [How to Turn Meeting Notes Into Action Items With AI](https://www.senna-filter.com/guides/how-to-turn-meeting-notes-into-action-items-with-ai), and for the message itself, [How to Write Emails With Claude](https://www.senna-filter.com/guides/how-to-write-emails-with-claude).
+If you do this often, put your instructions in a Claude Project so you only paste the notes. [What Is a Claude Project and How to Set One Up](https://www.senna-filter.com/guides/what-is-a-claude-project-and-how-to-set-one-up) walks through it.
 
 ## Status update checklist
 
