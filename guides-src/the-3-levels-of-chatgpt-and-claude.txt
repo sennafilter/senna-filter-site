@@ -1,9 +1,11 @@
-title: The 3 Levels of ChatGPT and Claude
+title: The 3 Levels of ChatGPT and Claude: Chat, Agent, Builder
 cat: basics agents
 date: 2026-08-06
-desc: What each product is actually for, and when to reach for it.
+desc: ChatGPT and Claude each work at three levels: chat, agent and builder. See what each level is for and which one to use for the task in front of you.
 lead: What each product is actually for — and when to reach for it.
 ---
+> **Short answer.** ChatGPT and Claude each work at three levels: chat, where you steer every step; agent, where you hand off a whole task; and builder, where you hand off the whole build. It is the same model at every level, so you are choosing how much to let go of the wheel.
+
 Both ChatGPT and Claude are really one brain with three ways to use it. Same intelligence underneath — what changes is how much you're driving versus how much you're handing off. Most people never leave level one. This walks you through all three, side by side for both tools, so you know exactly which one to open for the thing in front of you.
 
 > **The one idea to hold onto.** It's the same model at every level. Level one, you steer every step. Level two, you hand off a whole task. Level three, you hand off the whole build. You're not learning three tools — you're deciding how much to let go of the wheel.
@@ -67,3 +69,5 @@ Here's the part that surprises people: you use it the exact same way you use lev
 - **Level 3.** "Build me a simple [tracker / landing page / tool] that does [one specific thing]. Keep it clean, and walk me through how to run it."
 
 Same brain the entire time. The only thing that changes at each level is how much you let it off the leash. Most people are using the most powerful tools on earth like a search bar — you don't have to be one of them.
+
+Choosing between the two tools? See [Claude vs ChatGPT: Which One Should You Use?](https://www.senna-filter.com/guides/claude-vs-chatgpt-which-one-should-you-use). Curious where agents fit? Read [Agent or Just an Automation?](https://www.senna-filter.com/guides/agent-or-just-an-automation).

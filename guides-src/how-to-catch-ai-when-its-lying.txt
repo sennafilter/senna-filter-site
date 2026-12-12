@@ -63,3 +63,5 @@ Summarizing a long document? It's an easy place for details to slip, so see [How
 It's not that the model doesn't know — it's that it forgot it was allowed to say so. Every new model gets a little better at this. For now, it's still on you.
 
 Working with numbers? See [How to Analyze a Spreadsheet With Claude](https://www.senna-filter.com/guides/how-to-analyze-a-spreadsheet-with-claude) for a way to spot-check every answer.
+
+Want to understand why this happens? Read [Why Does AI Lie to You?](https://www.senna-filter.com/guides/why-ai-lies-to-you). To get better answers from the start, use the template in [How to Write a Good Prompt for Claude](https://www.senna-filter.com/guides/how-to-write-a-good-prompt-for-claude).
