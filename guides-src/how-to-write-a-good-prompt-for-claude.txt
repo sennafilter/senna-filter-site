@@ -1,9 +1,11 @@
-title: How to Write a Good Prompt for Claude
+title: How to Write a Good Prompt for Claude (5-Part Template)
 cat: prompting basics
 date: 2026-11-11
-desc: A simple five-part prompt you can reuse for almost anything, with before-and-after examples and a fill-in template.
+desc: How to write a good prompt for Claude: a reusable five-part formula, a copy-paste template and before-and-after examples you can use today.
 lead: A simple five-part prompt you can reuse for almost anything, with before-and-after examples and a fill-in template.
 ---
+> **Short answer.** A good prompt for Claude says who you are and what the job is, includes the real material, names the audience and tone, asks for a specific format and lets Claude ask questions first. The template below puts all five in one prompt you can reuse.
+
 Most bad AI answers come from a thin prompt. "Write me a bio" leaves Claude guessing about who you are, who's reading and how long it should be. The fix isn't a magic phrase. It's giving the same few pieces of information every time, so Claude doesn't have to guess.
 
 ## New to the words?
@@ -110,3 +112,5 @@ The second one takes thirty seconds longer to write and saves ten minutes of edi
 [ ] I let Claude ask me questions first.
 
 Prompts work for slides too. See [How to Make a Presentation With AI](https://www.senna-filter.com/guides/how-to-make-a-presentation-with-ai).
+
+Want to know when to double-check an answer? Read [Why AI Lies to You](https://www.senna-filter.com/guides/why-ai-lies-to-you) and [How to Catch AI When It's Lying](https://www.senna-filter.com/guides/how-to-catch-ai-when-its-lying). Not sure which tool to use? See [Claude vs ChatGPT: Which One Should You Use?](https://www.senna-filter.com/guides/claude-vs-chatgpt-which-one-should-you-use).

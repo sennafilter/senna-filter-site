@@ -1,9 +1,11 @@
-title: Why AI Lies to You
+title: Why Does AI Lie to You? (And How to Catch It)
 cat: thinking
 date: 2026-08-02
-desc: The one reason AI hands you confident wrong answers, and three ways to catch it before it burns you.
+desc: Why does AI give confident wrong answers? One reason explains it, plus three simple checks to catch made-up facts before they cost you.
 lead: The one reason AI hands you confident wrong answers — and three ways to catch it before it burns you.
 ---
+> **Short answer.** AI gives confident wrong answers because it is trained to be helpful, so it tends to guess instead of saying "I don't know." Catch it by giving it permission to not know, asking it to re-check its sources and verifying important answers in a fresh chat.
+
 AI will give you a wrong answer with total confidence. No hedging, no "I'm not sure" — just a clean, convincing response that happens to be made up. People call this hallucinating, and it's the single fastest way to get burned by a tool you otherwise trust. But there's one reason it happens, and once you understand it, catching it gets a lot easier. Here's the why, and the exact moves I use to check.
 
 # 1. The one reason it happens
@@ -84,3 +86,5 @@ Is the following accurate? Check each claim and tell me what's wrong or unsuppor
 - **Permission:** "it's okay if you don't know."
 - **Show its work:** ask for sources, then re-check the sources.
 - **Fresh chat:** paste it cold, verify from scratch.
+
+Next, try the checks on a real answer with [How to Catch AI When It's Lying](https://www.senna-filter.com/guides/how-to-catch-ai-when-its-lying), or see the other common failure in [Two Ways AI Gets Things Wrong](https://www.senna-filter.com/guides/two-ways-ai-gets-things-wrong).
