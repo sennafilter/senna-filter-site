@@ -90,6 +90,8 @@ A review date matters. It makes the choice feel less permanent, because you've a
 
 Want better answers from every prompt in this guide? See [How to Write a Good Prompt for Claude](https://www.senna-filter.com/guides/how-to-write-a-good-prompt-for-claude).
 
+Once the decision is made, turn it into a schedule with [How to Plan Your Week With AI](https://www.senna-filter.com/guides/how-to-plan-your-week-with-ai).
+
 ## Decision checklist
 
 [ ] I described the situation and answered Claude's questions honestly.
