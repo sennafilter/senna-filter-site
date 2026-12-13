@@ -1,0 +1,88 @@
+title: How to Plan Your Week With AI (To-Do List to Time Blocks)
+cat: life claude
+date: 2026-12-13
+desc: Turn a messy to-do list into a realistic week. Prompts for Claude or ChatGPT that sort priorities, estimate time and build a plan you can follow.
+lead: Dump everything on your mind, let AI sort it, then end up with a week that fits the hours you actually have.
+---
+> **Short answer.** Paste your whole to-do list into Claude or ChatGPT along with your fixed commitments and the hours you really have, ask it to sort tasks by importance and deadline, then ask for a day-by-day plan with a buffer. Adjust it yourself before you trust it.
+
+Most weekly plans fail for one reason: they assume you have more time than you do. A long list feels productive to write and impossible to finish. AI is good at the boring middle part: sorting, grouping and fitting tasks into the gaps. You stay in charge of what matters. This guide shows a simple five-step routine that takes about ten minutes on Sunday night or Monday morning.
+
+> **Privacy first.** Leave out client names, confidential work details and anything personal you wouldn't paste into a public tool. Describe tasks in general terms, like "prepare the quarterly update," and follow your workplace's AI policy.
+
+## New to the words?
+
+- **Time block.** A chunk of your calendar set aside for one kind of task, like "9 to 10:30, focused writing."
+- **Buffer.** Empty time left on purpose for things that run over or pop up.
+- **Prompt.** The message you type to the AI. The more real detail you give, the better the plan.
+
+# 1. Do a brain dump
+
+~ Get everything out of your head before you ask for help.
+
+Write every task, errand and worry as a messy list. Don't sort it. Include deadlines if you know them.
+
+```
+Here is everything on my plate this week, in no order: [paste list]. Don't plan anything yet. Ask me up to five questions that would help you plan well, such as deadlines, who is waiting on me, or what is flexible.
+```
+
+> **Start here.** Spend two minutes writing the list before you open any AI tool. A rough list beats a perfect one you never write.
+
+# 2. Tell it your real week
+
+~ AI can't plan around limits it doesn't know about.
+
+Give it your fixed commitments (meetings, school pickup, appointments), the hours you're available, and when you do your best work.
+
+```
+My fixed commitments: [list with days and times]. I can work between [start] and [end]. I focus best in the [morning/afternoon]. I usually lose about an hour a day to interruptions. Keep that in mind.
+```
+
+**Why it matters.** Without this, the plan will look neat and fall apart by Tuesday.
+
+# 3. Sort by importance and deadline
+
+~ Not everything on the list deserves this week.
+
+```
+Sort my list into four groups: 1) must happen this week, 2) important but can wait, 3) quick tasks under 15 minutes, 4) things I could drop or hand to someone else. Explain your reasoning in one line each, and tell me if you're unsure.
+```
+
+Read the groups. You know your work and your life better than the AI does, so move anything that's in the wrong place. If a task is vague, ask it to break the task into smaller steps.
+
+# 4. Build the plan with a buffer
+
+~ Ask for a schedule that leaves room for real life.
+
+```
+Using the "must happen" and "quick tasks" groups, build a day-by-day plan for Monday to Friday. Put the hardest task in my best focus hours, batch the quick tasks together, and leave at least 20 percent of each day unscheduled. Show it as a simple table with time blocks.
+```
+
+If the plan is too full, say so: "Remove anything that isn't essential and move it to next week." A plan with fewer items that you finish beats a packed plan you abandon.
+
+# 5. Check it, then adjust midweek
+
+~ A plan is a draft until you test it against your own judgment.
+
+Look at the plan and ask yourself: Are the time estimates believable? Did it schedule something during a commitment I forgot to mention? Is there a day that looks impossible?
+
+```
+Review your plan for problems. Which tasks might take longer than you estimated, and what would you cut first if I fall behind?
+```
+
+AI can be confidently wrong about how long things take, because it doesn't know your pace. For more on spotting that, read [How to Catch AI When It's Lying](https://www.senna-filter.com/guides/how-to-catch-ai-when-its-lying). On Wednesday, paste in what you finished and what's left and ask for a revised plan.
+
+If you want the AI to remember your routine, set up a [Claude Project](https://www.senna-filter.com/guides/what-is-a-claude-project-and-how-to-set-one-up) with your usual commitments saved. For general prompt habits, see [How to Write a Good Prompt for Claude](https://www.senna-filter.com/guides/how-to-write-a-good-prompt-for-claude). And for bigger choices behind the list, try [How to Make a Hard Decision With AI](https://www.senna-filter.com/guides/how-to-make-a-decision-with-ai).
+
+> **The mistake.** Letting AI fill every hour. Plans without breathing room are the ones people quit by midweek.
+
+> **Note.** This is general education, not professional advice. Calendar and scheduling features differ by tool and change often, so check the official help pages for your tool.
+
+## Weekly planning checklist
+
+[ ] I wrote a full brain dump first.
+[ ] I told the AI my fixed commitments and real available hours.
+[ ] I sorted tasks into must-do, can-wait, quick and drop.
+[ ] The plan has at least 20 percent buffer.
+[ ] I checked the time estimates myself.
+[ ] I left out confidential details.

@@ -72,6 +72,8 @@ Paste the rotation into a note, or into a Claude Project so it remembers your fa
 Add two "emergency dinners" to my plan that use only pantry and freezer items and take 15 minutes or less.
 ```
 
+For the rest of your week, see [How to Plan Your Week With AI](https://www.senna-filter.com/guides/how-to-plan-your-week-with-ai).
+
 ## Meal plan checklist
 
 [ ] I gave rules: time, budget, tastes and equipment.
