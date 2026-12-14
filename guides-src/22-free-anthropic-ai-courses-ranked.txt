@@ -1,9 +1,11 @@
-title: 22 Free Anthropic AI Courses, Ranked
+title: 22 Free Anthropic AI Courses, Ranked: Where to Start
 cat: resources
 date: 2026-07-17
-desc: Every one is free. Here's the order to actually take them in.
+desc: Anthropic offers 22 free courses and no map. Here is the order to take them in, by level: beginner, at work, advanced, or developer.
 lead: Every one is free. Here's the order to actually take them in.
 ---
+> **Short answer.** Start with Claude 101, then AI Fluency: Framework and Foundations. If you already use AI at work, jump to Intro to Claude Cowork. Check anthropic.skilljar.com for the current course list.
+
 Anthropic has twenty-two free courses and no map for where to start, so most people open one, feel behind, and close the tab. This is the path. Start at your level, follow the track, and skip the ones that aren't for you yet.
 
 Everything lives at [anthropic.skilljar.com](https://anthropic.skilljar.com) — no credit card, no API key, and every course ends in a certificate you can drop on LinkedIn.
@@ -49,3 +51,5 @@ Everything lives at [anthropic.skilljar.com](https://anthropic.skilljar.com) —
 21. **AI Fluency for Kids (K–12)** (younger learners). Age-appropriate AI basics for kids across the K–12 range. They really did think of everyone.
 
 > **The mistake most people make.** Trying to take all of them. You don't need the developer run or the cloud courses unless you write code. Pick your track, finish it, then decide if you want more. Two finished courses beat twenty-two open tabs.
+
+Want a plain-English glossary to go with the courses? Try the [AI Fluency starter pack](https://www.senna-filter.com/guides/ai-fluency-starter-pack).

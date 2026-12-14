@@ -1,9 +1,11 @@
-title: The AI Stack I Actually Use
+title: The AI Stack I Actually Use: 20 Tools Sorted by Job
 cat: resources
 date: 2026-09-14
-desc: 20 tools, sorted into the 5 folders I build everything from.
+desc: The 20 AI tools I use, sorted into five folders (build, think, create, ship, grow) so you know which one to reach for and can skip the rest.
 lead: 20 tools, sorted into the 5 folders I build everything from.
 ---
+> **Short answer.** You don't need 20 AI tools. Sort them by the job you're doing (build, think, create, ship or grow), pick one folder to focus on this month, and get good at one tool inside it.
+
 Most people collect AI tools like browser tabs — twenty open, none doing much. I don't think in tools, I think in jobs: what am I actually trying to do right now? Build something, think through something, create something, ship it, or grow it. Sort your tools that way and the overwhelm goes away. Here's every tool in my stack, what each one is for, and when to actually reach for it.
 
 > **Start here.** You don't need all 20. Pick the one folder that matches what you're doing this month, choose a single tool inside it, and get good at that. A stack grows one job at a time.
@@ -60,3 +62,5 @@ Most people collect AI tools like browser tabs — twenty open, none doing much.
 > **Start here.** Pick the one folder that matches your current goal. Set up a single tool in it this week. Come back for the next one when you actually need it.
 
 The best AI stack isn't the one with the most tools. It's the one where every tool has a clear job. Pick your folder, pick one tool, and go make something.
+
+Starting from zero? [Set up Claude in one day](https://www.senna-filter.com/guides/set-up-claude-in-one-day) is the first folder to fill, and [Claude vs ChatGPT](https://www.senna-filter.com/guides/claude-vs-chatgpt-which-one-should-you-use) helps you pick between the two thinking tools.

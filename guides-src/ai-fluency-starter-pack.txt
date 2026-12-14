@@ -79,3 +79,5 @@ AI has a vocabulary problem. Everyone uses the terms, almost no one explains the
 **Benchmark.** A standardized test used to measure and compare model performance. Companies use benchmarks to show how their model stacks up. Worth knowing because they can be gamed.
 
 **MCP (Model Context Protocol).** An open standard that lets AI models connect to external tools and data sources — your calendar, your files, your apps. The reason Claude can actually do things in the real world, not just talk about them.
+
+Ready for structured lessons? See the [22 free Anthropic AI courses, ranked](https://www.senna-filter.com/guides/22-free-anthropic-ai-courses-ranked).

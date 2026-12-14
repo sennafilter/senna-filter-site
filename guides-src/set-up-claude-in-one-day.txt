@@ -89,3 +89,5 @@ A project keeps everything about one thing in one place. It has its own files an
 [ ] One project created with files and context inside
 
 Most people blame Claude. It's almost always the setup. Do these five and you're already ahead of nearly everyone using it.
+
+Want the full tool list sorted by job? See [the AI stack I actually use](https://www.senna-filter.com/guides/the-ai-stack-i-actually-use).
