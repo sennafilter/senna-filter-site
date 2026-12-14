@@ -1,9 +1,11 @@
-title: Build an App With No Code and Actually Own It
+title: Build an App With No Code and Own It (Step by Step)
 cat: vibe
 date: 2026-08-06
-desc: Go from an idea to a live link you control, in three tools.
+desc: Build an app without writing code and keep the files yourself, so no platform can lock you in. Three tools, from idea to a live link you control.
 lead: Go from an idea to a live link you control — in three tools.
 ---
+> **Short answer.** Write a plain-English plan (a PRD) with Claude or ChatGPT, have Claude Code build the real project files, save it to your own GitHub, and deploy it to Vercel for a live link. Because you hold the code, you own the app instead of renting it.
+
 Most no-code tools hand you a working app and quietly keep you renting. Your whole project lives on their platform. If they raise prices, change their terms, or shut down, it can go with them.
 
 This is the version where you keep the code yourself. Same easy build, but the actual thing is yours — you can move it anywhere, and no single company can hold it hostage. It sounds way more technical than it is. It's three tools, and you can tell the AI to do most of the clicking for you.
@@ -85,3 +87,5 @@ This is the version where you keep the code yourself. Same easy build, but the a
 - **To ship it:** "Deploy this to Vercel from my GitHub repo and send me the live URL."
 
 GitHub is where you store your code. Vercel is where you ship it. Owning both is the difference between building something and actually keeping it.
+
+New to Claude Code? Start with [how to install Claude Code](https://www.senna-filter.com/guides/install-claude-code). Want the wider path from idea to live link? See [how to actually ship an app](https://www.senna-filter.com/guides/how-to-actually-ship-an-app).

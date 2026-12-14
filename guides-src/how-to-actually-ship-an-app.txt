@@ -96,3 +96,5 @@ Copy these into Claude Code. Fill in the brackets.
 [ ] Vercel is connected to that repo and gave you a live URL
 [ ] You opened the URL on your phone to confirm it works
 [ ] You made one edit by sentence and saw it go live automatically
+
+Prefer to own the code from day one? See [build an app with no code and actually own it](https://www.senna-filter.com/guides/build-an-app-with-no-code-and-own-it).
