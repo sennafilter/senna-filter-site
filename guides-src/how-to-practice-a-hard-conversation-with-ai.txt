@@ -1,0 +1,106 @@
+title: How to Practice a Hard Conversation With AI (Role-Play Prompts)
+cat: life claude thinking
+date: 2026-12-15
+desc: Rehearse a difficult talk with AI playing the other person, then get honest feedback on what you said. Copy-paste prompts included.
+lead: Rehearse the conversation you're dreading with AI playing the other side, so the real one feels familiar.
+---
+> **Short answer.** Tell Claude or ChatGPT who the other person is and how they tend to react, ask it to play that person one turn at a time, then ask for feedback on what you said. Repeat the scene a few times and keep the version that felt most natural.
+
+Some conversations are hard because you don't know how they will go: asking for more flexibility, giving tough feedback, setting a boundary with a family member. Saying the words out loud once beforehand makes the real moment much less scary. AI is a safe place to do that. It never gets tired, it doesn't remember your first clumsy try, and it can play the other person in a few different moods. This guide shows how to set it up and how to use the feedback without letting it script you.
+
+> **Before you start.** Use a made-up name and leave out details you wouldn't want stored, like full names, company names or private health information. This guide is general education, not professional, legal, HR or mental health advice. If a situation involves safety, harassment or a legal dispute, talk to the right person or service rather than a chatbot.
+
+## New to the words?
+
+- **Role-play.** You ask the AI to pretend to be someone and answer as they would, so you can practice a back-and-forth.
+- **Persona.** The description you give of that person: their job, their mood and how they usually respond.
+- **One turn at a time.** The AI says one reply, then waits for you. Without this it will write the whole conversation itself.
+- **Debrief.** A review at the end where you step out of the scene and look at what worked.
+
+# 1. Write down what you actually want
+
+~ If you don't know the goal, the practice has no point.
+
+**How to do it.** Finish two sentences on paper first: "The one thing I need them to understand is..." and "A good outcome would be...". Keep both short and realistic. You can't control how the other person responds, only how clearly you say it.
+
+> **Start here.** Pick a conversation that is real but low stakes for your first round. You'll learn the setup faster than if you start with the scariest one.
+
+# 2. Describe the other person
+
+~ A vague character gives you vague practice.
+
+```
+I want to practice a difficult conversation. I'll describe the situation and the other person. Play that person, and stay in character until I say "stop".
+
+Situation: [what is happening, in two or three sentences]
+The other person: [their role, how they usually communicate, what they care about]
+How they might react at first: [defensive / distracted / friendly but avoids the point / etc.]
+My goal: [your sentence from step 1]
+
+Reply one turn at a time, and wait for me to answer. Don't write my lines. Don't make it too easy, but don't be cruel either.
+```
+
+**Check it.** Read the first reply. If it sounds nothing like the real person, say so: "They're more direct than that, and they rarely apologize."
+
+# 3. Play the scene
+
+~ Answer the way you would really say it.
+
+Type your side the way you'd say it out loud, awkward bits included. If you get stuck, write "pause" and ask: "What are two ways I could respond here?" Then go back into the scene.
+
+Run it two or three times. Change one thing each round: make the other person more defensive, more upset or more cooperative. Real people surprise you, and this prepares you for that.
+
+> **The mistake.** Memorizing a script. The goal is to get comfortable with your main point and a few phrases, not to recite lines. The real person won't follow your script.
+
+# 4. Ask for a debrief
+
+~ This is where you get the most value.
+
+```
+Stop the role-play. Now act as a communication coach. Based on what I said, tell me:
+1. Where I was clear and where I was vague.
+2. Any phrases that might sound blaming or apologetic when I didn't mean them to.
+3. One thing I should say more directly.
+4. A calmer or clearer way to say my main point, in under two sentences.
+Be honest and specific, and quote my own words back to me.
+```
+
+**What to do next.** Take what helps and ignore the rest. The AI doesn't know this person or your history, so treat its advice as one opinion.
+
+# 5. Prepare for the three replies you fear
+
+~ You don't need to predict everything. Just the likely ones.
+
+```
+List the three most likely ways this person could respond that would be hardest for me, based on what I told you. For each, suggest a short, calm thing I could say, and one question I could ask to keep the conversation going.
+```
+
+Then practice those three moments in a new round of role-play.
+
+# 6. Make a one-card plan
+
+~ Short enough to glance at.
+
+```
+Turn what we practiced into a one-card plan: my main point in one sentence, two supporting facts, the one request I'm making, and the three phrases I want to remember. Keep it under 80 words.
+```
+
+Check any fact on the card against what you actually know. If you're also weighing whether to have the conversation at all, [How to Make a Hard Decision With AI](https://www.senna-filter.com/guides/how-to-make-a-decision-with-ai) can help you think it through first.
+
+## Limits worth knowing
+
+- **It's a guess at a person, not the person.** The real conversation will go differently.
+- **It can flatter you.** Ask it to point out weaknesses. For more on this, see [How to Catch AI When It's Lying](https://www.senna-filter.com/guides/how-to-catch-ai-when-its-lying).
+- **Your privacy matters.** [What Not to Paste Into ChatGPT or Claude at Work](https://www.senna-filter.com/guides/what-not-to-paste-into-chatgpt-or-claude-at-work) covers what to keep out.
+- **Settings change.** Check your tool's official privacy and data pages for how chats are stored.
+
+## Hard conversation checklist
+
+[ ] I wrote one sentence for what I need them to understand.
+[ ] I used a made-up name and left out private details.
+[ ] I told the AI to reply one turn at a time.
+[ ] I ran the scene at least twice with different reactions.
+[ ] I asked for a debrief and kept only what felt true to me.
+[ ] I made a short one-card plan, not a script.
+
+If you also want to practice for a job interview specifically, see [How to Prepare for a Job Interview With AI](https://www.senna-filter.com/guides/how-to-prepare-for-a-job-interview-with-ai).
