@@ -82,3 +82,5 @@ Do one 15-minute mock interview, re-read your five stories and write down three 
 [ ] I have an answer for salary, leaving and weaknesses.
 [ ] I have questions to ask them.
 [ ] I checked the company's recent news myself.
+
+Nervous about a different kind of talk, like feedback or a boundary? See [How to Practice a Hard Conversation With AI](https://www.senna-filter.com/guides/how-to-practice-a-hard-conversation-with-ai).

@@ -98,3 +98,5 @@ Want better answers from every prompt in this guide? See [How to Write a Good Pr
 [ ] I checked every assumption in the scorecard.
 [ ] I asked for the case against my favorite.
 [ ] I made the call myself and set a date to review it.
+
+Once you have decided, rehearse the talk itself with [How to Practice a Hard Conversation With AI](https://www.senna-filter.com/guides/how-to-practice-a-hard-conversation-with-ai).
