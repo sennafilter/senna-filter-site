@@ -89,3 +89,5 @@ Learning a language? There's a [step-by-step guide to learning a language with A
 [ ] I get feedback after each practice.
 [ ] I check important facts against a reliable source.
 [ ] I finish with a project.
+
+Studying for an exam? See [How to Study With Claude](https://www.senna-filter.com/guides/how-to-study-with-claude).

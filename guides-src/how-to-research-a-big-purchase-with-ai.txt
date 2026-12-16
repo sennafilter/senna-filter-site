@@ -101,3 +101,5 @@ Not sure which assistant to use for this? See [Claude vs ChatGPT: Which One Shou
 [ ] I read reviews for patterns, not verdicts.
 [ ] I checked the return policy and warranty.
 [ ] I wrote down my decision and the date I'll decide by.
+
+Heading out on a trip? See [How to Plan a Trip With AI](https://www.senna-filter.com/guides/how-to-plan-a-trip-with-ai).

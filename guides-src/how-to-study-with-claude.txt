@@ -1,9 +1,11 @@
 title: How to Study With Claude (Without Just Copying Answers)
 cat: life claude
 date: 2026-11-14
-desc: Turn your notes into a study guide, quiz yourself and get unstuck on hard topics, so you actually learn the material.
-lead: Turn your notes into a study guide, quiz yourself and get unstuck on hard topics, so you actually learn the material.
+desc: Study with Claude using your own notes: make a study guide, get quizzed one question at a time, build flashcards and plan to your exam date.
+lead: Study with Claude using your own notes: make a study guide, get quizzed one question at a time, build flashcards and plan to your exam date.
 ---
+> **Short answer.** Give Claude your own notes, ask for a study guide, then make it quiz you one question at a time instead of just explaining. Finish with flashcards and a schedule, and check key facts against your course material.
+
 Asking AI for the answer feels like studying and isn't. You read it, nod and forget it by Friday. The better use is making it work like a tutor and a quiz machine: it explains what you don't get, then tests you until you do. This guide shows how to set that up with your own notes, for school, a certification or a new skill.
 
 > **A note on honesty.** Check your school's rules on AI before you use it for graded work. Everything here is about learning the material, not producing something to hand in.
@@ -75,6 +77,8 @@ Cross-check anything that matters, like formulas, dates, dosages and definitions
 > **The mistake.** Studying only from AI's summary. Use it to organize and test yourself, then go back to the original material for the details.
 
 Got a long reading assignment or report to get through first? See [How to Summarize a Long Document or PDF With Claude](https://www.senna-filter.com/guides/how-to-summarize-a-long-document-with-claude).
+
+Want to be sure the answers are right? See [How to Catch AI When It's Lying](https://www.senna-filter.com/guides/how-to-catch-ai-when-its-lying).
 
 ## Study checklist
 
