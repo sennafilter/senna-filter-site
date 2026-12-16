@@ -1,9 +1,11 @@
-title: How to Build a Habit Tracker With Claude
+title: How to Build a Habit Tracker With Claude (No App Needed)
 cat: vibe life
 date: 2026-11-18
-desc: Make your own habit tracker page in about 20 minutes, shaped around the habits you actually have.
-lead: Make your own habit tracker page in about 20 minutes, shaped around the habits you actually have.
+desc: Build your own habit tracker with Claude in about 20 minutes: pick two to four habits, describe the monthly grid, and make missed days less harsh.
+lead: Build your own habit tracker with Claude in about 20 minutes: pick two to four habits, describe the monthly grid, and make missed days less harsh.
 ---
+> **Short answer.** Pick two to four small habits, then ask Claude to build a monthly checkbox grid that saves your checkmarks. Ask it to go easy on missed days, and save the page somewhere you'll open it.
+
 Habit apps are built for everyone, so they fit nobody. You get streaks you don't care about and reminders you turn off. With Claude you can build a tracker that does exactly what you want and nothing else. It takes one prompt and a few rounds of tweaks, and it's a good first thing to build because you'll know right away whether it works.
 
 ## New to the words?
@@ -74,6 +76,8 @@ Or put it online with GitHub and Vercel so you can open it on any device with a 
 Paste in what you did, or just look at the page, and ask: "Which habit did I miss most and what's one small change that would help?" Adjust one thing and keep going.
 
 > **The mistake.** Adding more habits when it works. Add one only after the current ones feel automatic.
+
+Want more small things to build? See [5 Everyday Things to Build With AI This Weekend](https://www.senna-filter.com/guides/5-everyday-things-to-build-with-ai-this-weekend). Ready to put it online? See [How to Actually Ship an App](https://www.senna-filter.com/guides/how-to-actually-ship-an-app).
 
 ## Tracker checklist
 

@@ -1,8 +1,8 @@
-title: How to Plan a Trip With AI
+title: How to Plan a Trip With AI (Itinerary Prompts That Work)
 cat: life claude
 date: 2026-11-15
-desc: Build a day-by-day itinerary from your preferences and bookings, and avoid the mistakes AI makes with travel details.
-lead: Build a day-by-day itinerary from your preferences and bookings, and avoid the mistakes AI makes with travel details.
+desc: Plan a trip with AI: share your pace and bookings, get a day-by-day itinerary with rainy-day backups, then check hours and prices before you go.
+lead: Plan a trip with AI: share your pace and bookings, get a day-by-day itinerary with rainy-day backups, then check hours and prices before you go.
 ---
 > **Short answer.** Describe the trip and your pace, paste in your confirmed bookings, and let Claude draft a day-by-day plan with a backup for each day. Then check hours, prices and reservations on official sources, because AI can get those wrong.
 
@@ -77,6 +77,8 @@ Turn this itinerary into a clean page I can open on my phone, with a tab for eac
 Ask Claude for a short list of "if this goes wrong" notes: what to do if a flight is cancelled, where to find a pharmacy, and the local emergency number. Save it with your confirmations.
 
 Comparing gear, luggage or tech before you go? See [How to Research a Big Purchase With AI](https://www.senna-filter.com/guides/how-to-research-a-big-purchase-with-ai).
+
+Worried about trusting what it tells you? See [How to Catch AI When It's Lying](https://www.senna-filter.com/guides/how-to-catch-ai-when-its-lying). Setting a trip budget? See [How to Make a Budget With Claude](https://www.senna-filter.com/guides/how-to-make-a-budget-with-claude).
 
 ## Trip checklist
 

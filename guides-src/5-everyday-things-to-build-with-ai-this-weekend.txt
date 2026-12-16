@@ -177,3 +177,5 @@ The [section] doesn't look right. [Describe what you see]. Fix it and keep every
 ```
 
 Build one this weekend, and use it Monday.
+
+A good first build: [How to Build a Habit Tracker With Claude](https://www.senna-filter.com/guides/how-to-build-a-habit-tracker-with-claude).
