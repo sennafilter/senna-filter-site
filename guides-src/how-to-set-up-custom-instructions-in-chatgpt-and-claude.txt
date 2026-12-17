@@ -1,0 +1,92 @@
+title: How to Set Up Custom Instructions in ChatGPT and Claude
+cat: claude prompting setup
+date: 2026-12-17
+desc: Stop re-explaining yourself every chat. Write one short note about who you are and how you like answers, and save it in ChatGPT or Claude.
+lead: Stop re-explaining yourself every chat. Write one short note about who you are and how you like answers, and save it in ChatGPT or Claude.
+---
+> **Short answer.** Open the personalization or preferences area of your settings in ChatGPT or Claude, and save a short note that says who you are, how you want answers written and what to avoid. Test it with a real question, then trim whatever doesn't change the answer.
+
+Every new chat starts from zero, so you end up typing the same background again and again: your job, your tone, "keep it short." Custom instructions fix that. You write the note once, and the AI reads it at the start of every chat. This guide shows what to put in it, where to find it and how to tell whether it's working.
+
+## New to the words?
+
+- **Custom instructions.** A note you save once that the AI reads at the start of your chats. Each app names it a little differently, such as personalization or preferences.
+- **Memory.** Some apps can also save facts from your chats on their own. That is separate from the note you write yourself.
+- **Project.** A workspace that holds instructions and files for one topic. See [what a Claude Project is](https://www.senna-filter.com/guides/what-is-a-claude-project-and-how-to-set-one-up).
+
+# 1. Decide what the AI should always know
+
+~ Three things, not thirty.
+
+Before you open any settings, answer these in plain sentences:
+
+- **Who you are.** Your work, your level with the topic, what you use AI for.
+- **How you want answers.** Short or detailed, plain English or technical, bullets or paragraphs.
+- **What to avoid.** The habits that annoy you, like long intros, flattery or a pile of options when you wanted one.
+
+> **Start here.** Look at the last five chats you started. What did you explain every time? That repeated part is your first instruction.
+
+# 2. Write the note
+
+~ Short, specific and in your own words.
+
+Paste this into any chat and fill in the brackets. Ask the AI to turn your answers into a clean note.
+
+```
+I want to write a short note that I'll save in my AI settings, so every chat starts with the right background. Here are my answers:
+
+Who I am and what I use AI for: [your answer]
+How I like answers written: [your answer]
+What I want you to avoid: [your answer]
+
+Turn this into a note of about 100 words, written as instructions to an AI. Use plain language and no filler. Then ask me two questions that would make the note better.
+```
+
+**Why it works.** Specific beats vague. "Explain things like I'm smart but new to this" does more than "be helpful."
+
+# 3. Find the setting and save it
+
+~ Look for personalization or preferences.
+
+**In ChatGPT.** Open your settings and look for a personalization section with a custom instructions option.
+
+**In Claude.** Open your settings and look for your profile or personal preferences. If you use Claude Projects, you can also give a single project its own instructions.
+
+Menu names move around as the apps change, so use the words above as a guide and check the official help pages if you can't find it. Paste in your note and save.
+
+# 4. Test it with a real question
+
+~ Don't trust it until you've seen it work.
+
+Open a new chat, because old chats may not pick up the change. Ask something you'd really ask.
+
+```
+Without using my saved instructions, answer this the way you normally would. Then answer it again using them. Question: [a real question from your week]
+```
+
+If the two answers look the same, make the note more specific. If a rule you didn't mean shows up, remove that line.
+
+# 5. Trim it and update it
+
+~ Instructions get stale.
+
+Once a month, delete anything that no longer matches your work, and add a line when you catch yourself repeating something. For different rules for different jobs, use separate Projects instead of one long note.
+
+# 6. Keep private things out
+
+~ A saved note is saved.
+
+Don't put passwords, account numbers, client names or anything confidential in your instructions. Your note is stored with your account, and you may forget it's there. If you use AI at work, read [what not to paste into ChatGPT or Claude at work](https://www.senna-filter.com/guides/what-not-to-paste-into-chatgpt-or-claude-at-work) and follow your company's rules.
+
+> **The mistake.** Writing "always be accurate" and thinking it's solved. Instructions change how an answer is written, not whether the facts are right. Still check anything that matters, and see [how to catch AI when it's lying](https://www.senna-filter.com/guides/how-to-catch-ai-when-its-lying).
+
+Want better results from each message too? Read [how to write a good prompt for Claude](https://www.senna-filter.com/guides/how-to-write-a-good-prompt-for-claude). Not sure which app to use? See [Claude vs ChatGPT](https://www.senna-filter.com/guides/claude-vs-chatgpt-which-one-should-you-use).
+
+## Custom instructions checklist
+
+[ ] I listed who I am, how I want answers and what to avoid.
+[ ] My note is about 100 words or less.
+[ ] I saved it in the personalization or preferences settings.
+[ ] I tested it in a new chat with a real question.
+[ ] I left out passwords, client names and anything confidential.
+[ ] I have a reminder to trim it once a month.
