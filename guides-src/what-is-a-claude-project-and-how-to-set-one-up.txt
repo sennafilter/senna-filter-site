@@ -81,6 +81,8 @@ Fix the instructions or add files based on what it says is missing.
 
 Once a month, delete outdated files, add new ones and tighten the instructions. When Claude gets something wrong repeatedly, add a line to the instructions to fix it.
 
+Setting up Claude for all of your chats, not just one project? See [how to set up custom instructions in ChatGPT and Claude](https://www.senna-filter.com/guides/how-to-set-up-custom-instructions-in-chatgpt-and-claude).
+
 ## Project checklist
 
 [ ] The project has one clear job.

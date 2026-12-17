@@ -101,6 +101,8 @@ The second one takes thirty seconds longer to write and saves ten minutes of edi
 - **Wrong direction?** "That's not what I meant. Here's what I'm after: [one sentence]."
 - **Made something up?** "Which parts of that are you not sure about? Mark them."
 
+Tired of repeating the same background in every prompt? Save it once with [custom instructions](https://www.senna-filter.com/guides/how-to-set-up-custom-instructions-in-chatgpt-and-claude).
+
 ## Check your prompt
 
 [ ] I said who I am and what I'm doing.
