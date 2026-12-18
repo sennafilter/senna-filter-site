@@ -4,6 +4,8 @@ date: 2026-11-20
 desc: Is it safe to put work info into ChatGPT or Claude? A plain-English check for what to keep out, how to swap in safe stand-ins, and who to ask.
 lead: A quick way to decide what's safe to share with an AI tool at work, and how to get the help without the risk.
 ---
+> **Short answer.** Check your workplace policy first, use an approved tool, and keep passwords, customer records and anything under an NDA out. For everything else, swap real names and numbers for placeholders.
+
 Most people using AI at work have had the same pause: you're about to paste in a client email, a spreadsheet or meeting notes, and you wonder if you should. There's a good answer, and it isn't "never" or "whatever". This guide gives you a simple sort, a trick for getting help without sharing the sensitive parts, and the questions to ask your workplace.
 
 > **A note on scope.** This is general education, not legal or compliance advice. Your employer's rules come first, and they can differ a lot from one company to the next.
@@ -71,7 +73,7 @@ You fill in the specifics yourself. This is often all you need, and it keeps the
 
 Read what comes back before it leaves your hands. Make sure placeholders are replaced, nothing was invented, and nothing in the draft says more than you meant to. Our guide on [catching AI when it's wrong](https://www.senna-filter.com/guides/how-to-catch-ai-when-its-lying) walks through quick checks.
 
-For meeting notes, see [how to turn meeting notes into action items with AI](https://www.senna-filter.com/guides/how-to-turn-meeting-notes-into-action-items-with-ai), which uses the same privacy habit.
+For long reports and PDFs, see [how to summarize a long document with Claude](https://www.senna-filter.com/guides/how-to-summarize-a-long-document-with-claude). For meeting notes, see [how to turn meeting notes into action items with AI](https://www.senna-filter.com/guides/how-to-turn-meeting-notes-into-action-items-with-ai), which uses the same privacy habit.
 
 > **The mistake.** Assuming a tool is fine for work because it's popular. Whether it's allowed is your workplace's call, not the tool's.
 

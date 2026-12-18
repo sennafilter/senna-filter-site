@@ -4,9 +4,11 @@ date: 2026-11-23
 desc: Turn a long report, contract or PDF into a summary you can trust. Prompts that pull out key points, and how to check Claude didn't miss or invent anything.
 lead: Turn a 40-page document into a one-page summary in minutes, and learn how to check that it's right before you rely on it.
 ---
+> **Short answer.** Upload the document, tell Claude why you are reading it, and ask for a structured summary with page or section references. Then spot-check at least three claims against the original before you rely on it.
+
 Someone sends you a 40-page report with "thoughts?" and a deadline. You don't have time to read every line, but you can't afford to miss the one paragraph that matters. Claude can read the whole thing and hand you a summary in a minute or two. The catch is that a summary is only useful if it covers the right things and doesn't quietly change what the document says. This guide shows how to ask for the summary you actually need, and how to check it.
 
-> **Privacy first.** Don't upload confidential or personal material to any AI tool unless your workplace allows it. Check your company's AI policy first, and use the tools it approves.
+> **Privacy first.** Don't upload confidential or personal material to any AI tool unless your workplace allows it. Check your company's AI policy first, and use the tools it approves. Not sure what is safe to share? See [What Not to Paste Into ChatGPT or Claude at Work](https://www.senna-filter.com/guides/what-not-to-paste-into-chatgpt-or-claude-at-work).
 
 ## New to the words?
 
