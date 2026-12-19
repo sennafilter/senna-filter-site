@@ -1,9 +1,11 @@
-title: Where to Use AI, and Where to Keep Thinking
+title: When to Use AI and When to Think for Yourself
 cat: thinking
 date: 2026-09-17
-desc: The line between using AI to get better and letting it make you replaceable.
+desc: When to use AI and when to think for yourself: hand it the drafting and cleanup, keep the judgment, and use teaching prompts so AI makes you sharper.
 lead: The line between using AI to get better and letting it make you replaceable.
 ---
+> **Short answer.** Use AI for first drafts, cleanup, summaries, boilerplate and research legwork. Keep the decisions and problems with no template for yourself, and make your own attempt first so AI teaches you instead of just finishing the work.
+
 There's a difference between learning to work with AI and letting it do all the work for you. If it writes your work, summarizes every reading, and hands you the answer before you've wrestled with the question, you're producing more but getting sharper at nothing. You don't become valuable because you can produce something fast. You become valuable when you can solve a problem you've never seen before. Here's where to lean on AI hard, where to keep your own hands on the wheel, and how to make AI teach you instead of replacing you.
 
 # 1. Where to use AI: hand it these
@@ -72,4 +74,4 @@ Here's my attempt at [task]. Don't rewrite it yet — first tell me the three bi
 
 Use AI to get better, not just to get finished. Faster, yes — but also smarter, more capable, more adaptable. That's how you use AI to become extra employable.
 
-Facing a big choice, not just a task? See [How to Make a Hard Decision With AI](https://www.senna-filter.com/guides/how-to-make-a-decision-with-ai).
+Want to see the "teach me" approach in a real skill? Try [How to Learn a Language With Claude or ChatGPT](https://www.senna-filter.com/guides/how-to-learn-a-language-with-ai). Facing a big choice, not just a task? See [How to Make a Hard Decision With AI](https://www.senna-filter.com/guides/how-to-make-a-decision-with-ai).

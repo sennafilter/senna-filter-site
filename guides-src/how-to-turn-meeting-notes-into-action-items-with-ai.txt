@@ -81,4 +81,4 @@ Here are the action items from our last meeting. Write a short agenda for the ne
 [ ] I checked the summary against what was actually said.
 [ ] I sent it within an hour.
 
-Need to present what came out of the meeting? See [How to Make a Presentation With AI](https://www.senna-filter.com/guides/how-to-make-a-presentation-with-ai).
+Got a long report or PDF instead of meeting notes? See [How to Summarize a Long PDF or Document With Claude](https://www.senna-filter.com/guides/how-to-summarize-a-long-document-with-claude). Need to present what came out of the meeting? See [How to Make a Presentation With AI](https://www.senna-filter.com/guides/how-to-make-a-presentation-with-ai).

@@ -1,9 +1,11 @@
-title: How to Summarize a Long Document or PDF With Claude
+title: How to Summarize a Long PDF or Document With Claude
 cat: claude basics
 date: 2026-11-23
-desc: Turn a long report, contract or PDF into a summary you can trust. Prompts that pull out key points, and how to check Claude didn't miss or invent anything.
+desc: How to summarize a long PDF or document with Claude: prompts for a summary you can trust, page references, and a check that nothing was missed or invented.
 lead: Turn a 40-page document into a one-page summary in minutes, and learn how to check that it's right before you rely on it.
 ---
+> **Short answer.** Tell Claude why you're reading the document, upload it and ask for a structured summary with page or section references, then check the summary against the original before you rely on it.
+
 Someone sends you a 40-page report with "thoughts?" and a deadline. You don't have time to read every line, but you can't afford to miss the one paragraph that matters. Claude can read the whole thing and hand you a summary in a minute or two. The catch is that a summary is only useful if it covers the right things and doesn't quietly change what the document says. This guide shows how to ask for the summary you actually need, and how to check it.
 
 > **Privacy first.** Don't upload confidential or personal material to any AI tool unless your workplace allows it. Check your company's AI policy first, and use the tools it approves.
