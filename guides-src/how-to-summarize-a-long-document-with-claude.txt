@@ -1,9 +1,11 @@
-title: How to Summarize a Long Document or PDF With Claude
+title: How to Summarize a PDF or Long Document With Claude
 cat: claude basics
 date: 2026-11-23
-desc: Turn a long report, contract or PDF into a summary you can trust. Prompts that pull out key points, and how to check Claude didn't miss or invent anything.
+desc: How to summarize a PDF or long report with Claude: copy-paste prompts for key points, page references, and a quick check that nothing was missed or invented.
 lead: Turn a 40-page document into a one-page summary in minutes, and learn how to check that it's right before you rely on it.
 ---
+> **Short answer.** Tell Claude why you're reading the document and who the summary is for, upload it, and ask for a structured summary with page or section references. Then spot-check a few claims against the original before you rely on it.
+
 Someone sends you a 40-page report with "thoughts?" and a deadline. You don't have time to read every line, but you can't afford to miss the one paragraph that matters. Claude can read the whole thing and hand you a summary in a minute or two. The catch is that a summary is only useful if it covers the right things and doesn't quietly change what the document says. This guide shows how to ask for the summary you actually need, and how to check it.
 
 > **Privacy first.** Don't upload confidential or personal material to any AI tool unless your workplace allows it. Check your company's AI policy first, and use the tools it approves.
@@ -64,7 +66,7 @@ Other good follow-ups: "What questions should I ask the person who wrote this?" 
 
 ~ Break it up instead of hoping it all fits.
 
-If Claude tells you the file is too big, or the summary seems to skip the middle, split the document into parts (by chapter or section) and summarize each one. Then ask for a summary of the summaries.
+If Claude tells you the file is too big, or the summary seems to skip the middle, split the document into parts (by chapter or section) and summarize each one. Then ask for a summary of the summaries. If your long document is a spreadsheet instead, see [How to Analyze a Spreadsheet With Claude](https://www.senna-filter.com/guides/how-to-analyze-a-spreadsheet-with-claude).
 
 ```
 Here are my summaries of each section of a long document. Combine them into one summary with the main themes, and flag anywhere the sections seem to contradict each other.
@@ -88,6 +90,8 @@ Review your own summary against the document. List anything you stated that isn'
 ```
 
 AI can sound confident while being wrong. For how and why that happens, read [How to Catch AI When It's Lying](https://www.senna-filter.com/guides/how-to-catch-ai-when-its-lying). For better prompts in general, see [How to Write a Good Prompt for Claude](https://www.senna-filter.com/guides/how-to-write-a-good-prompt-for-claude).
+
+Need to present what you found? [How to Make a Presentation With AI](https://www.senna-filter.com/guides/how-to-make-a-presentation-with-ai) turns your notes into a slide outline.
 
 > **The mistake.** Forwarding an AI summary of a contract, policy or report as if it were the document itself. People will act on it, so make sure it's right first.
 
