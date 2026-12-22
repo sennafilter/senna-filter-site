@@ -4,7 +4,9 @@ date: 2026-11-29
 desc: Use Claude or ChatGPT as a patient conversation partner and tutor: set your level, practice real situations, get corrected and build a weekly routine.
 lead: Use AI as a tutor that never gets tired of your mistakes: set your level, practice real conversations, get corrected and keep a simple weekly routine.
 ---
-Most people use AI for a language the same way they use a translator: type English, get Spanish, move on. You get the sentence and learn nothing. The better use is practice. AI will chat with you at 11pm, never sighs when you get it wrong, and can match its speed to yours. This guide sets that up in a few prompts, whether you're starting from zero or dusting off school French.
+> **Short answer.** Don't use AI as a translator. Tell it your level and goal, practice real conversations in role-play, ask for corrections with reasons, and follow a short daily plan. Check tricky grammar somewhere other than AI.
+
+Most people use AI for a language the same way they use a translator: type English, get Spanish, move on. You get the sentence and learn nothing. The better use is practice. AI will chat with you at 11pm, never sighs when you get it wrong, and can match its speed to yours. This guide sets that up in a few prompts, whether you're starting from zero or dusting off school French. Not sure which assistant to pick? See [Claude vs ChatGPT: Which One Should You Use?](https://www.senna-filter.com/guides/claude-vs-chatgpt-which-one-should-you-use).
 
 > **A note on limits.** AI is a good practice partner, not a full course. It can make mistakes, and it may not know how people talk in your target region. Use it alongside a course, an app or real people when you can.
 

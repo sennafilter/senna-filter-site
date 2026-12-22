@@ -4,6 +4,8 @@ date: 2026-11-25
 desc: Turn a rough idea into a clear slide outline, a speaker script and a deck you can present, using Claude or ChatGPT plus the slide tool you already use.
 lead: Turn a rough idea into a clear slide outline, a speaker script and a deck you can present, using Claude or ChatGPT plus the slide tool you already use.
 ---
+> **Short answer.** Start with your audience and one takeaway, build the outline before any slides, add your own checked material, then write short slide text and separate speaker notes. Rehearse with AI as a tough audience before you present.
+
 Most bad presentations fail before a single slide exists. The story is muddy, so the slides are crowded. AI is very good at fixing that early part. It can ask you the questions you skipped, shape the story and write the words. Then you drop it into PowerPoint, Google Slides or Keynote and make it look right. This guide walks through the order that works.
 
 > **Before you start.** Don't paste confidential numbers, client names or unreleased plans into an AI chat unless your workplace allows it. Swap in stand-ins like "Client A". See [What Not to Paste Into ChatGPT or Claude at Work](https://www.senna-filter.com/guides/what-not-to-paste-into-chatgpt-or-claude-at-work).
@@ -93,7 +95,7 @@ Act as a tough but fair [audience, e.g. senior manager]. I'll tell you my takeaw
 
 Then practice the talk once out loud with a timer. Cut a slide if you run long.
 
-Want to turn a meeting into the raw material for a deck? See [How to Turn Meeting Notes Into Action Items With AI](https://www.senna-filter.com/guides/how-to-turn-meeting-notes-into-action-items-with-ai).
+Got a long report to boil down first? See [How to Summarize a PDF or Long Document With Claude](https://www.senna-filter.com/guides/how-to-summarize-a-long-document-with-claude). Want to turn a meeting into the raw material for a deck? See [How to Turn Meeting Notes Into Action Items With AI](https://www.senna-filter.com/guides/how-to-turn-meeting-notes-into-action-items-with-ai).
 
 ## Presentation checklist
 
