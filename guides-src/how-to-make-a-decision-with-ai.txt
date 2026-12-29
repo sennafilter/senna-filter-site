@@ -82,7 +82,7 @@ A review date matters. It makes the choice feel less permanent, because you've a
 
 ## Keep these in mind
 
-- **AI tends to agree with you.** If you lead with your preference, you may get it echoed back. Ask for the case against, as in step 5.
+- **AI tends to agree with you.** If you lead with your preference, you may get it echoed back. Ask for the case against, as in step 5, or see [How to Stop ChatGPT and Claude From Just Agreeing With You](https://www.senna-filter.com/guides/how-to-stop-chatgpt-and-claude-from-just-agreeing-with-you).
 - **It only knows what you tell it.** It can't see your full situation, your relationships or your values unless you say them.
 - **Check facts that matter.** Prices, dates and rules change. Use official sources, and see [How to Catch AI When It's Lying](https://www.senna-filter.com/guides/how-to-catch-ai-when-its-lying).
 - **Protect private details.** Leave out names, account numbers and anything you wouldn't want stored. See [What Not to Paste Into ChatGPT or Claude at Work](https://www.senna-filter.com/guides/what-not-to-paste-into-chatgpt-or-claude-at-work).

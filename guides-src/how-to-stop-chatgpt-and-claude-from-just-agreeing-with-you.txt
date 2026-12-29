@@ -1,0 +1,95 @@
+title: How to Stop ChatGPT and Claude From Just Agreeing With You
+cat: thinking prompting
+date: 2026-12-29
+desc: AI chatbots often echo your opinion back. Here are 5 prompts for getting honest pushback from ChatGPT or Claude on your plan, draft or idea.
+lead: Five prompt habits that get you real pushback instead of an AI that tells you what you want to hear.
+---
+> **Short answer.** AI tends to echo whatever you lead with, so hide your preference, ask for the case against it, and give the AI a role that rewards disagreement. Then test the answer in a fresh chat before you trust it.
+
+You share a plan and the reply is "Great idea!" You share a draft and it's "Strong work!" It feels nice, and it's not much help. Chatbots are built to be helpful and pleasant, so they can drift toward agreeing with you, especially when you've made your own opinion obvious. The fix isn't a magic setting. It's changing how you ask.
+
+> **A note on advice.** This is general education, not professional advice. For big money, health, legal or career choices, use AI to sharpen your thinking, then check with a qualified person.
+
+## New to the words?
+
+- **Sycophancy.** When an AI flatters you or agrees too easily, instead of telling you what it actually "thinks."
+- **Leading question.** A question that hints at the answer you want, like "This is a great plan, right?"
+- **Red team.** A person or tool whose job is to attack a plan so its weak spots show up before the real world finds them.
+
+# 1. Take your opinion out of the question
+
+~ The less the AI knows what you hope for, the less it can echo it.
+
+**How to do it.** Describe the plan neutrally, with no hints about whether you love it or doubt it. Compare these two openings: "I think quitting my gym for home workouts is smart, don't you?" versus the prompt below.
+
+```
+Here is a plan I'm considering: [describe it neutrally]. Evaluate it as if a stranger came up with it. List what is strong, what is weak and what is missing.
+```
+
+**Why it works.** Without a preference to match, the AI has nothing to flatter.
+
+> **Start here.** Take a question you asked AI recently and rewrite it with every "I think" and "don't you agree" removed. Run it again and compare.
+
+# 2. Ask for the case against it
+
+~ Disagreement on request is easier to get than disagreement by chance.
+
+```
+Give me the three strongest honest arguments against this plan. Don't soften them, and don't balance them with positives. Then tell me which one worries you most.
+```
+
+**Why it works.** You've made pushback the assignment, so being agreeable now means arguing well.
+
+# 3. Give it a job that rewards disagreement
+
+~ A role changes what "helpful" means.
+
+```
+Act as a skeptical advisor whose job is to find problems before I commit. Review my plan below. For each problem, tell me how likely it is to matter and what I could do about it. If you honestly find no serious problems, say so and explain why.
+```
+
+Notice the last line. It keeps the AI from inventing problems just to look tough. You want accurate, not harsh.
+
+# 4. Make it pick, with reasons
+
+~ Fence-sitting is a polite form of agreeing.
+
+When a reply says "there are good points on both sides," force a choice.
+
+```
+If you had to pick one, which would you choose and why? Give me a direct answer first, then your reasoning, then what would change your mind.
+```
+
+# 5. Re-check in a fresh chat
+
+~ Long chats build momentum, and the AI tends to stay consistent with what it already said.
+
+If you've pushed back and the AI suddenly reverses itself, or you've been chatting for a while and it keeps agreeing, don't treat that as proof. Open a new chat, paste in only the plan and the critique, and ask for a verdict with no history. For more on this habit, see [How to Catch AI When It's Lying](https://www.senna-filter.com/guides/how-to-catch-ai-when-its-lying).
+
+> **Try this.** Paste: "Here is a plan and a critique of it. Which side is stronger, and what's the one thing I should check next?"
+
+## Signs you're getting flattered
+
+- It praises your idea before it has asked a single question about it.
+- Every answer starts with "Great question" or "You're absolutely right."
+- It changes its answer the moment you disagree, without new information.
+- The "downsides" are vague, like "it may take effort."
+
+Spotting these is half the battle. The [humanizer guide](https://www.senna-filter.com/guides/humanizer-delete-every-ai-tell-in-your-writing) lists the sycophantic tone as one of the tells in AI writing.
+
+## Make it the default
+
+Once you know which prompts work, you can stop retyping them. Put a short line in your custom instructions, such as "Be direct. Point out problems before praising anything. If you disagree with me, say so." Check the app's own help pages for where that setting lives, since menus change.
+
+## Keep the final call yours
+
+Honest feedback is input, not a verdict. The AI doesn't know your life, your budget or your risk tolerance unless you've said so, and it can be wrong while sounding sure. Use it to find weak spots, then decide for yourself. [How to Make a Hard Decision With AI](https://www.senna-filter.com/guides/how-to-make-a-decision-with-ai) walks through that whole process, and [Where to Use AI, and Where to Keep Thinking](https://www.senna-filter.com/guides/where-to-use-ai-and-where-to-keep-thinking) shows where the line sits.
+
+## Honest-feedback checklist
+
+[ ] I described my plan without saying what I hope the answer is.
+[ ] I asked for the strongest case against it.
+[ ] I gave the AI a role that rewards finding problems.
+[ ] I made it choose instead of sitting on the fence.
+[ ] I re-checked the verdict in a fresh chat.
+[ ] I verified any fact that mattered, and I made the call myself.
