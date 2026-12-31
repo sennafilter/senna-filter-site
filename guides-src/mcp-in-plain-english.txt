@@ -1,9 +1,11 @@
-title: MCP in Plain English
+title: What Is MCP? Model Context Protocol in Plain English
 cat: claude basics setup
 date: 2026-11-06
-desc: What MCP actually is, why it matters, and how to connect your first app to Claude in about five minutes.
+desc: What is MCP (Model Context Protocol)? A plain-English explainer, plus how to connect your first app to Claude in about five minutes, no code.
 lead: What MCP actually is, why it matters, and how to connect your first app to Claude in about five minutes.
 ---
+> **Short answer.** MCP (Model Context Protocol) is a standard way for AI to plug into other apps and tools, like one cable that fits every device. In Claude you use it through connectors: open Settings, then Connectors, pick an app and click Connect.
+
 Most people use AI like a smart stranger. It knows a lot, but it can't see your email, your calendar, your files, or your notes, so you end up copying and pasting everything in by hand. MCP is what fixes that. This guide explains what it is in plain English, then walks you through connecting your first app to Claude.
 
 ## New to the words?
@@ -100,6 +102,7 @@ Look at my Notion page called [page name]. Tell me what's out of date or missing
 - Connect apps you'd be comfortable describing out loud to a coworker.
 - Check what permissions each connector asks for, and approve only what you need.
 - Turn connectors off for chats that don't need them.
+- Not sure what is safe to share? Read [what not to paste into ChatGPT or Claude at work](https://www.senna-filter.com/guides/what-not-to-paste-into-chatgpt-or-claude-at-work) first.
 - Treat anything an AI reads in an email or a document as untrusted. It can contain instructions written by someone else.
 - You can disconnect any app from Settings whenever you want.
 
@@ -156,3 +159,5 @@ Show me every app you used to answer that and what you searched for in each one.
 ```
 
 Build the connection once, and any AI that speaks MCP can use it.
+
+Want to put your connectors to work? See [things you can automate with Claude](https://www.senna-filter.com/guides/things-you-can-automate-with-claude), or the difference between [an agent and an automation](https://www.senna-filter.com/guides/agent-or-just-an-automation).

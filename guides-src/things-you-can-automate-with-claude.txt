@@ -1,14 +1,16 @@
-title: Things You Can Automate With Claude
+title: What Can You Automate With Claude? 7 Tasks to Hand Off
 cat: agents claude setup
 date: 2026-10-23
-desc: Real examples of daily tasks to hand off to Claude, the exact prompts to copy, and how to set each one to run on its own.
+desc: What can you automate with Claude? Seven daily tasks to hand off, with copy-paste prompts and steps to schedule each one to run on its own.
 lead: Hand off the stuff you dread. Here are the tasks worth automating first, with the exact prompts to copy.
 ---
+> **Short answer.** Start with the task you dread most that repeats on a schedule and mostly involves reading, sorting or summarizing, like an inbox or newsletter digest. Connect the app, test your prompt by hand a few times, then ask Claude to turn it into a scheduled task.
+
 I don't think everything should be handed off to AI. But if you're doing the same boring task by hand every single day, you're giving away time you could spend on the work you actually care about. For me, it was my inbox every morning and my newsletters. I'm subscribed to about ten, so that's ten a day, and reading all of them started to take forever. Now Claude handles both before I start my day. This guide gives you that setup, plus more examples worth handing off, each with a prompt you can copy.
 
 ## New to the words?
 
-- **Connector.** Permission for Claude to read from an app you already use, like Gmail, Google Calendar, Google Drive or Notion. You sign in once in settings, under Connectors. Claude only sees what your account can see.
+- **Connector.** (Built on MCP, [explained here](https://www.senna-filter.com/guides/mcp-in-plain-english).) Permission for Claude to read from an app you already use, like Gmail, Google Calendar, Google Drive or Notion. You sign in once in settings, under Connectors. Claude only sees what your account can see.
 - **Scheduled task.** Instructions Claude runs by itself at a time you pick, like every weekday at 7 a.m. You write them once and it keeps going.
 - **Digest.** The one summary it hands you at the end of the run. Instead of opening ten things, you open one.
 
@@ -157,3 +159,5 @@ Every weekday at [time], search the web for news from the last 24 hours about [y
 If you want the full walkthrough for a morning brief across your email, calendar and Notion, the [Daily Brief guide](https://www.senna-filter.com/guides/your-first-ai-agent-the-daily-brief) covers it step by step.
 
 If something happens every day and you dread doing it, that's the first thing to hand off.
+
+Not sure if a task needs a full agent? Read [Agent, or Just an Automation?](https://www.senna-filter.com/guides/agent-or-just-an-automation). And before you connect work email, check [what not to paste into ChatGPT or Claude at work](https://www.senna-filter.com/guides/what-not-to-paste-into-chatgpt-or-claude-at-work).

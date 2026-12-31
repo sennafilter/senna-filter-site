@@ -1,9 +1,11 @@
-title: Claude Skills Guide
+title: What Are Claude Skills? How to Build Your First One
 cat: claude setup
 date: 2026-07-08
-desc: Stop re-explaining yourself every time you open a new chat. Set it up once and Claude remembers forever.
+desc: What is a Claude skill? Save your instructions once so Claude follows them in every chat, plus eight skills worth building first.
 lead: Stop re-explaining yourself every time you open a new chat. Set it up once. Claude remembers forever.
 ---
+> **Short answer.** A Claude skill is a set of instructions you write once so Claude already knows how you work, instead of you re-explaining it in every new chat. To make one, install the Skill Creator in Claude Desktop (Customize, Skills, Browse), then describe the skill or walk Claude through a workflow.
+
 ## What is a skill?
 
 A skill is a set of instructions that teaches Claude how you work. Your brand voice. Your meeting format. Your coding style. Your formatting standards. Instead of re-explaining all of that every new chat, you write it down once — and Claude already knows. Every time.
@@ -56,3 +58,7 @@ You don't have to think about it. Claude recognizes when a task matches a skill 
 | "Write a caption for this reel" + paste script | Calls your Caption Writer skill, in your voice with your CTA structure |
 | "Draft an email to my client about the delay" | Calls your Email Drafter skill, so it sounds like you and not a template |
 | "Turn this into a report" | Calls your Report Builder skill with your headers and your structure |
+
+## Want to go further?
+
+There is more than one way to make a skill. See [Make Your First AI Skill](https://www.senna-filter.com/guides/make-your-first-ai-skill), or teach Claude by doing the task once with [Record a Skill](https://www.senna-filter.com/guides/record-a-skill). Skills and projects work well together: here is [what a Claude Project is and how to set one up](https://www.senna-filter.com/guides/what-is-a-claude-project-and-how-to-set-one-up).
