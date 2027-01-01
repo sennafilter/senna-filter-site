@@ -85,3 +85,5 @@ Planning a big purchase? [How to Research a Big Purchase With AI](https://www.se
 [ ] I picked a day each month to check in.
 
 Budgeting is one of many choices that get easier with a clear method. See [How to Make a Hard Decision With AI](https://www.senna-filter.com/guides/how-to-make-a-decision-with-ai) for weighing bigger money decisions.
+
+Want your budget sheet to add things up for you? See [How to Write Excel and Google Sheets Formulas With AI](https://www.senna-filter.com/guides/how-to-write-excel-formulas-with-ai).

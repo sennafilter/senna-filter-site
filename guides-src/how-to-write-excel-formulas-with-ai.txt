@@ -1,0 +1,92 @@
+title: How to Write Excel and Google Sheets Formulas With AI
+cat: life claude
+date: 2027-01-01
+desc: Describe what you want in plain English, get a formula from Claude or ChatGPT, then test it and fix errors. No need to memorize a single function.
+lead: Describe the result you want in plain English, get a formula you can paste, and learn how to test it before you trust it.
+---
+> **Short answer.** Tell Claude or ChatGPT which app you use, what your columns hold and the result you want, paste the formula it gives you into one cell, then test it on a few rows you can check by hand. If you get an error, paste the error and the formula back and ask for a fix.
+
+You know what you want the spreadsheet to do, but not the formula that does it. Describe the job the way you'd tell a coworker and let AI write the formula. The catch is that a formula can look right and be wrong, so this guide also shows you how to check it.
+
+> **A note on honesty.** This is general education, not professional financial or business advice. If a spreadsheet drives a real money decision, have someone who knows the subject review it.
+
+## New to the words?
+
+- **Formula.** An instruction you type into a cell, starting with an equals sign, that calculates something.
+- **Function.** A built-in tool inside a formula, like one that adds numbers or looks up a value.
+- **Cell reference.** The address of a cell, like B2. Formulas use these to know where your data is.
+- **Error value.** A message like #N/A or #DIV/0! that shows up when a formula can't finish.
+
+# 1. Describe your sheet, not just your goal
+
+~ AI can't see your spreadsheet, so give it the map.
+
+The number one reason AI gives a bad formula is that it guessed your layout. Tell it the app, the column letters, what each column holds and which row your data starts on.
+
+```
+I'm using [Excel or Google Sheets]. My data starts in row 2. Column A is [customer name], column B is [order date], column C is [amount]. I want [the total amount for one customer, or the number of orders in March, or whatever you need]. Write one formula for cell [E2] and explain it in one plain sentence.
+```
+
+**Make it better.** Paste the header row and two sample rows if you can. Real examples beat descriptions, but swap real names and account numbers for made-up ones first, and check your workplace's AI rules (see [What Not to Paste Into ChatGPT or Claude at Work](https://www.senna-filter.com/guides/what-not-to-paste-into-chatgpt-or-claude-at-work)). For more on giving clear instructions, see [How to Write a Good Prompt for Claude](https://www.senna-filter.com/guides/how-to-write-a-good-prompt-for-claude).
+
+> **Start here.** Pick one calculation you currently do by hand. Write it out as a sentence: "For each row, I want ___ based on ___."
+
+# 2. Paste it into one cell first
+
+~ Never fill down a formula you haven't tested.
+
+Copy the formula, click one cell and paste it. Press Enter and look at the result. Don't copy it down a thousand rows yet. If the answer looks strange, stop here and go to step 4.
+
+If a function isn't recognized, tell the AI exactly which app and version you use.
+
+# 3. Test it on rows you can check by hand
+
+~ Two minutes of checking beats an hour of cleanup.
+
+Pick two or three rows where you already know the right answer, or can work it out with a calculator. Compare. Include one odd row, like a blank cell or a zero, since that's where formulas often break.
+
+```
+Here's the formula you gave me and the results it produced for three rows: [paste rows and results]. The correct answers should be [your numbers]. Tell me whether the formula is doing what I asked and, if not, what's different.
+```
+
+If it passes, fill it down. If not, you've caught the problem before it reached your real numbers. The same habit applies to any AI answer, as in [How to Catch AI When It's Lying](https://www.senna-filter.com/guides/how-to-catch-ai-when-its-lying).
+
+# 4. Fix errors by pasting them back
+
+~ You don't have to understand the error to solve it.
+
+When you see something like #N/A or #VALUE!, give the AI everything at once: the formula, the exact error, and a sample of the cells it points to.
+
+```
+This formula gives me the error [paste error]. Formula: [paste formula]. The cells it refers to look like this: [paste a few values]. Explain what's going wrong in plain English, then give me a corrected formula.
+```
+
+**Common cause.** Numbers stored as text, extra spaces or mixed date formats. Check the cells yourself to confirm.
+
+# 5. Ask it to teach you the formula
+
+~ So next time you don't need to ask.
+
+Once a formula works, ask for a walkthrough so you can spot mistakes faster.
+
+```
+Break this formula into parts and tell me what each part does.
+```
+
+If the sheet is turning into a bigger analysis, try [How to Analyze a Spreadsheet With Claude](https://www.senna-filter.com/guides/how-to-analyze-a-spreadsheet-with-claude), where you ask questions about the whole file instead of building each formula yourself.
+
+> **The mistake.** Filling a formula down the whole sheet without testing it. One wrong cell reference can quietly produce a full column of wrong numbers.
+
+## Formula checklist
+
+[ ] I told the AI which app I use.
+[ ] I listed my columns and where the data starts.
+[ ] I pasted the formula into one cell first.
+[ ] I checked two or three rows by hand.
+[ ] I included an odd row, like a blank or a zero.
+[ ] I removed private data from any sample rows.
+[ ] I asked for an explanation so I can reuse it.
+
+## Where to go next
+
+Tracking spending? Try [How to Make a Budget With Claude](https://www.senna-filter.com/guides/how-to-make-a-budget-with-claude). Exact steps and menus change, so check Excel's or Google Sheets' official help pages if something on your screen looks different.
