@@ -1,0 +1,90 @@
+title: When to Start a New Chat With ChatGPT or Claude
+cat: basics claude
+date: 2027-01-02
+desc: Why long AI chats get worse, the signs it's time to start over, and how to carry your work into a fresh chat without losing anything.
+lead: Long chats drift, forget and repeat themselves. Here is how to spot it, and how to restart in two minutes without losing your work.
+---
+> **Short answer.** Start a new chat when the AI begins forgetting earlier details, repeating itself or ignoring your instructions, or when you switch to a different task. Before you leave, ask it for a short summary of the work so far and paste that into the new chat.
+
+You are forty messages into a chat and the answers have gone strange. It ignores a rule you set at the start. It brings back an idea you already rejected. Nothing is broken, and it isn't you. Long chats get harder for an AI to handle, and a fresh start often fixes it in seconds. This guide shows you the signs, and a simple handoff so starting over doesn't cost you anything.
+
+> **Good to know.** Limits and memory features differ between ChatGPT and Claude and change over time. Check each tool's official help pages for how much one chat can hold and what it remembers between chats.
+
+## New to the words?
+
+- **Chat (or conversation).** One running thread with the AI. Everything in it is visible to the AI while it answers.
+- **Context.** Everything the AI can "see" right now: your messages, its replies and any files you added.
+- **Context limit.** The most the AI can hold in view at once. Past that, older material may be dropped or handled less well.
+- **Handoff summary.** A short recap you ask the AI to write so a new chat can pick up where the old one stopped.
+
+# 1. Know the signs it's time
+
+~ The AI rarely tells you. You have to notice.
+
+**What to look for.** Any of these is a signal:
+
+- It forgets something you told it earlier, like your audience or a rule.
+- It repeats an answer or an idea you already rejected.
+- Its answers get vaguer, or it stops following the format you asked for.
+- It mixes up details from two different tasks in the same chat.
+- The chat is very long and every reply is slow to scroll back through.
+
+> **Start here.** If you have corrected the same mistake twice, stop correcting and restart. A third correction rarely works.
+
+# 2. Start fresh when the topic changes
+
+~ One chat, one job.
+
+**Why it matters.** Old messages stay in view and can quietly steer new answers. If you finished planning a trip and now want help with a work document, open a new chat. The AI then answers the new task without dragging the old one along.
+
+**A simple rule.** Different goal, different chat. Same goal, same chat, until the signs in step 1 show up.
+
+# 3. Ask for a handoff summary before you leave
+
+~ This is the step that makes restarting painless.
+
+Paste this in the old chat:
+
+```
+I'm going to continue this in a new chat. Write a handoff summary I can paste there. Include: my goal, the decisions we've made, the rules and preferences I gave you, what's finished, what's still open, and the exact next step. Keep it under 300 words and use bullet points.
+```
+
+**Check it.** Read the summary before you copy it. Fix anything wrong or missing, because the new chat will trust it completely.
+
+# 4. Open the new chat with the summary
+
+~ Give it the recap first, then the task.
+
+```
+Here is a summary of work I'm continuing from an earlier chat:
+
+[paste the summary]
+
+Read it, tell me in two sentences what you understand the goal to be, then wait for my next instruction.
+```
+
+**Why the last line helps.** Asking it to say the goal back lets you catch a misunderstanding before it costs you a whole answer.
+
+# 5. Keep the things that should survive every chat
+
+~ Stop retyping the same rules.
+
+If you keep pasting the same background, your tone, or your rules, put them somewhere permanent instead of in a chat. Both tools offer ways to do this, such as saved instructions or project spaces. See [What Is a Claude Project and How to Set One Up](https://www.senna-filter.com/guides/what-is-a-claude-project-and-how-to-set-one-up).
+
+# 6. Don't trust a long chat's facts either
+
+~ Restarting helps focus, not accuracy.
+
+A fresh chat doesn't make the AI more correct. Whatever chat you are in, check important names, numbers and claims yourself. [How to Catch AI When It's Lying](https://www.senna-filter.com/guides/how-to-catch-ai-when-its-lying) shows how.
+
+Want better first messages so you need fewer corrections? Read [How to Write a Good Prompt for Claude](https://www.senna-filter.com/guides/how-to-write-a-good-prompt-for-claude).
+
+## New-chat checklist
+
+[ ] I noticed a sign: forgetting, repeating, ignoring rules or mixing tasks.
+[ ] I asked for a handoff summary and read it.
+[ ] I fixed anything wrong in the summary.
+[ ] I opened a new chat and pasted the summary first.
+[ ] I asked the AI to say the goal back before continuing.
+[ ] I moved my repeating rules into saved instructions or a project.
+[ ] I still double-checked the facts that matter.
