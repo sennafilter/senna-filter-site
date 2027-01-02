@@ -88,3 +88,5 @@ Once a month, delete outdated files, add new ones and tighten the instructions. 
 [ ] I added the files Claude actually needs.
 [ ] I left out anything sensitive.
 [ ] I tested it with a new chat.
+
+A project keeps your background across chats. When a single chat drifts, [start a new one](https://www.senna-filter.com/guides/when-to-start-a-new-chat-with-chatgpt-or-claude) with a short summary.

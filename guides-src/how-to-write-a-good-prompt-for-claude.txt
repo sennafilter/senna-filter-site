@@ -110,3 +110,5 @@ The second one takes thirty seconds longer to write and saves ten minutes of edi
 [ ] I let Claude ask me questions first.
 
 Prompts work for slides too. See [How to Make a Presentation With AI](https://www.senna-filter.com/guides/how-to-make-a-presentation-with-ai).
+
+Chats getting long and messy? See [When to Start a New Chat With ChatGPT or Claude](https://www.senna-filter.com/guides/when-to-start-a-new-chat-with-chatgpt-or-claude).
